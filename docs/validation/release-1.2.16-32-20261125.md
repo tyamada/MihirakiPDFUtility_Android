@@ -71,3 +71,18 @@ Play Consoleの製品版トラックで、見開きPDFユーティリティの1.
 | 2026-11-29 03:55ごろ | 審査中 | すべてターゲット設定済み | 未確認 |
 
 4回とも審査・配信状況に変化はなかった。各地域の公開ストアでの入手可否は未確認。
+
+## CIのNode.js 24対応と検証結果
+
+コミット `b44be18` で `.github/workflows/ci.yml` の4つのActionを更新した。
+
+| Action | 更新前 | 更新後 |
+| --- | --- | --- |
+| `actions/checkout` | `v4` | `v7` |
+| `actions/setup-java` | `v4` | `v6` |
+| `actions/setup-python` | `v5` | `v7` |
+| `android-actions/setup-android` | `v3` | `v4` |
+
+- [更新後のCI](https://github.com/tyamada/MihirakiPDFUtility_Android/actions/runs/46189680323) は成功。Android SDKセットアップ、デバッグAPKビルド、Lint、単体テスト、資料・スクリプトの検証が通過した。
+- [更新前のCI](https://github.com/tyamada/MihirakiPDFUtility_Android/actions/runs/46188997970) で出ていたNode.js 20と `setup-java@v4` の非推奨警告は、更新後の実行ログおよびジョブの注釈に表示されていないことを確認した。
+- 同じコミットの [Pagesデプロイ](https://github.com/tyamada/MihirakiPDFUtility_Android/actions/runs/46189679618) も成功した。
