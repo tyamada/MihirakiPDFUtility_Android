@@ -86,3 +86,10 @@ Play Consoleの製品版トラックで、見開きPDFユーティリティの1.
 - [更新後のCI](https://github.com/tyamada/MihirakiPDFUtility_Android/actions/runs/46189680323) は成功。Android SDKセットアップ、デバッグAPKビルド、Lint、単体テスト、資料・スクリプトの検証が通過した。
 - [更新前のCI](https://github.com/tyamada/MihirakiPDFUtility_Android/actions/runs/46188997970) で出ていたNode.js 20と `setup-java@v4` の非推奨警告は、更新後の実行ログおよびジョブの注釈に表示されていないことを確認した。
 - 同じコミットの [Pagesデプロイ](https://github.com/tyamada/MihirakiPDFUtility_Android/actions/runs/46189679618) も成功した。
+
+## 製品版の一般公開確認（2026-12-01 JST）
+
+- **2026年12月1日15:58ごろ（日本時間）**、Play Consoleの製品版トラックで1.2.16（versionCode 32）が「Google Play で公開」と表示され、「12月1日 13:22 に公開」と記載されていた。「公開の概要」の最終公開日も12月1日だった。
+- 日本・米国・韓国・台湾・香港・マカオの6地域すべてが製品版の配信対象。各地域を `gl` で指定したGoogle Playの掲載ページで、v1.2.16とインストールボタンの表示を確認した。日本向けページではボタンが有効で、他の5地域向けページでは無効だった。各地域のアカウントでの入手可否は未検証。インストールは実施していない。
+- [Google Play掲載ページ](https://play.google.com/store/apps/details?id=com.takumayamada22.pdfutility)
+- 指定6地域向けの一般公開をXの `@tyamada22` で案内し、掲載を確認した。 [公開案内](https://x.com/tyamada22/status/2127658962233471062)
