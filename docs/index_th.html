@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mihiraki: PDF Utility - เครื่องมือแก้ไข PDF สำหรับ Android</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="lang-toggle">
+        <select aria-label="ภาษา" onchange="location.href=this.value;">
+            <option value="index.html">English</option>
+            <option value="index_ja.html">日本語 (Japanese)</option>
+            <option value="index_ko.html">한국어 (Korean)</option>
+            <option value="index_zh.html">中文 (简体)</option>
+            <option value="index_zh_tw.html">中文 (繁體 - 台灣)</option>
+            <option value="index_zh_hk.html">中文 (繁體 - 香港)</option>
+            <option value="index_de.html">Deutsch (German)</option>
+            <option value="index_fr.html">Français (French)</option>
+            <option value="index_es.html">Español (Spanish)</option>
+            <option value="index_pt.html">Português (Portuguese)</option>
+            <option value="index_vi.html">Tiếng Việt (Vietnamese)</option>
+            <option value="index_tl.html">Tagalog (Filipino)</option>
+            <option value="index_ne.html">नेपाली (Nepali)</option>
+            <option value="index_in.html">Bahasa Indonesia</option>
+            <option value="index_ms.html">Bahasa Melayu</option>
+            <option value="index_it.html">Italiano (Italian)</option>
+            <option value="index_th.html" selected>ไทย (Thai)</option>
+        </select>
+    </div>
+
+    <div class="nav">
+        <a href="index_th.html">หน้าแรก</a>
+        <a href="privacy_th.html">นโยบายความเป็นส่วนตัว</a>
+        <a href="support_th.html">ช่วยเหลือ</a>
+    </div>
+
+    <header>
+        <img src="icon/MihirakiPDFUtility-icon-512.png" alt="ไอคอน Mihiraki: PDF Utility" style="max-width: 100px; height: auto;">
+        <h1 style="text-align: center;">Mihiraki: PDF Utility</h1>
+        <p class="tagline">จัดระเบียบ รวม แบ่ง หมุน และแก้ไขไฟล์ PDF สำหรับงาน การเรียน และมังงะได้อย่างง่ายดาย</p>
+        <p style="text-align: center; margin-top: 1rem;"><a href="https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.16-sideload-test.1" style="display: inline-block; background-color: #007074; color: #fff; padding: 0.65rem 1.25rem; border-radius: 8px; text-decoration: none; font-weight: bold;">APK ทดลองใช้งาน (GitHub)</a></p>
+    </header>
+
+    <section id="about">
+        <h2 style="text-align: center;">เกี่ยวกับแอป</h2>
+        <div class="content-area">
+            <p>Mihiraki PDF Utility เป็นเครื่องมือครบครันสำหรับผู้อ่านและผู้จัดการเอกสาร ไม่ว่าจะเป็นการจัดระเบียบหนังสือสแกน การรวมเอกสาร หรือการจัดเรียงหน้าใหม่ อินเทอร์เฟซที่ใช้งานง่ายช่วยให้ทำได้สะดวกบนอุปกรณ์ Android</p>
+            <p>
+                <img src="images/feature-graphic-en.png" alt="ภาพรวมฟีเจอร์หลัก" style="width: 80%; margin-top: 20px; border-radius: 10px;">
+            </p>
+        </div>
+    </section>
+
+    <section id="features">
+        <h2 style="text-align: center;">ฟีเจอร์หลัก</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>มุมมองหน้าคู่ (Mihiraki)</h3>
+                <p>แสดงสองหน้าเคียงข้างกัน รองรับทั้งทิศทางการอ่านซ้ายไปขวา (LTR) และขวาไปซ้าย (RTL) สำหรับมังงะและหนังสือญี่ปุ่น</p>
+                <img src="screenshots/smartphone/en_phone_02_spread_landscape.png" alt="ตัวอย่างมุมมองหน้าคู่ (สมาร์ทโฟน)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>การแบ่งหน้าอัจฉริยะ</h3>
+                <p>แบ่งหน้าคู่เป็นหน้าเดี่ยวได้อย่างง่ายดาย รองรับทั้งการแบ่งแนวตั้ง (ซ้าย/ขวา) และแนวนอน (บน/ล่าง)</p>
+                <img src="screenshots/tablet_10/en_tablet10_01_page_grid_landscape.png" alt="ตัวอย่างการแบ่งหน้า (แท็บเล็ต)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>จัดเรียงหน้าแบบลากและวาง</h3>
+                <p>จัดระเบียบไฟล์ PDF เพียงลากภาพตัวอย่าง ย้ายทีละหน้าหรือหลายหน้าพร้อมกันได้ทันที</p>
+                <img src="screenshots/smartphone/en_phone_03_page_edit_portrait.png" alt="ตัวอย่างการจัดเรียงหน้า (สมาร์ทโฟน)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>รวมและต่อท้ายไฟล์ PDF</h3>
+                <p>รวมไฟล์ PDF หลายไฟล์เป็นเอกสารเดียว หรือแทรกหน้าว่างและหมุนหน้าได้อย่างสะดวก</p>
+                <img src="screenshots/tablet_7/en_tablet7_05_insert_pdf_landscape.png" alt="ตัวอย่างการรวมไฟล์ PDF (แท็บเล็ต)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>การวินิจฉัยและบันทึกการตรวจสอบ</h3>
+                <p>รันการทดสอบวินิจฉัยและวัดประสิทธิภาพภายในแอป พร้อมตรวจสอบบันทึกการทำงานในเครื่องที่ปกป้องความเป็นส่วนตัว (เก็บรักษา 24 ชั่วโมง ประมวลผลออฟไลน์ ไม่ส่งออกภายนอกอัตโนมัติ)</p>
+            </div>
+            <div class="feature-card">
+                <h3>เมนูแบบปรับตามหน้าจอและปรับแต่งได้</h3>
+                <p>ปรับเลย์เอาต์อัตโนมัติ: แถบเมนูแนวนอนบนหน้าจอกว้างตั้งแต่ 840 dp ขึ้นไป และชีตเมนูด้านล่างบนหน้าจอเล็ก พร้อมปรับแต่งปุ่มแถบเครื่องมือได้ในตัวเลือก</p>
+            </div>
+            <div class="feature-card">
+                <h3>คู่มือเริ่มต้นใช้งานแบบโต้ตอบ</h3>
+                <p>แนะนำขั้นตอนการใช้งานสำหรับผู้ใช้ใหม่ พร้อมตัวเลือกไม่ต้องแสดงอีก ลองเปิด PDF ตัวอย่างได้ทันที และเปิดดูซ้ำจากวิธีใช้ได้ตลอดเวลา</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="device-showcase">
+        <h2 style="text-align: center;">รองรับหลากหลายอุปกรณ์</h2>
+        <p style="text-align: center;">ออกแบบมาให้ใช้งานได้อย่างราบรื่นทั้งบนสมาร์ทโฟน แท็บเล็ต และเดสก์ท็อปอย่าง ChromeOS</p>
+        <div style="text-align: center; margin-top: 30px;">
+            <img src="screenshots/smartphone/en_phone_06_properties_portrait.png" alt="ตัวอย่างการใช้งานบนสมาร์ทโฟน" style="width: 30%; margin: 10px;">
+            <img src="screenshots/tablet_10/en_tablet10_06_properties_landscape.png" alt="ตัวอย่างการใช้งานบนแท็บเล็ต" style="width: 30%; margin: 10px;">
+            <img src="screenshots/chromebook/en_desktop_06_properties_landscape.png" alt="ตัวอย่างการใช้งานบน Chromebook" style="width: 30%; margin: 10px;">
+        </div>
+    </section>
+
+    <section id="sample-pdfs">
+        <h2 style="text-align: center;">PDF ตัวอย่าง</h2>
+        <div class="content-area" style="max-width: 800px; margin: 0 auto; text-align: left;">
+            <p style="text-align: center;">ดาวน์โหลดมังงะ PDF ตัวอย่างเพื่อทดลองใช้งานแอป:</p>
+            <p>มีทั้งหมด 51 ไฟล์ ใน 14 ภาษา (17 รูปแบบภูมิภาค) ภาษาละ 3 ตอน ตรวจสอบขนาดและค่า SHA-256 เมื่อดาวน์โหลด พร้อมเก็บรักษาไฟล์เดิมไว้</p>
+            <p class="sample-hub"><a href="https://tyamada.github.io/manga-prompt-kit/samples/en/">ดาวน์โหลด PDF ตัวอย่าง</a></p>
+            <div style="margin-top: 20px; font-size: 0.9em; line-height: 1.6; border-top: 1px solid #ddd; padding-top: 15px;">
+                <p><strong>"The Try-It Club" ตอนที่ 1–3</strong><br>
+                © 2026 Komairo Hiyori</p>
+                <p>ส่วนของผลงานที่ผู้เผยแพร่ถือลิขสิทธิ์เผยแพร่ภายใต้สัญญาอนุญาต <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons Attribution 4.0 International (CC BY 4.0)</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="video-guides">
+        <h2>วิดีโอแนะนำ</h2>
+        <p>วิดีโอแนะนำเป็นภาษาอังกฤษและเปิดบน YouTube</p>
+        <ul>
+            <li><a href="https://www.youtube.com/playlist?list=PLa-QGEwHSDRo">เพลย์ลิสต์คู่มือการใช้งาน (5 วิดีโอ)</a></li>
+        </ul>
+    </section>
+
+    <footer style="text-align: center; margin-top: 50px; padding: 20px; border-top: 1px solid #ccc;">
+        <p>&copy; 2026 Takuma Yamada. Built with Jetpack Compose.</p>
+    </footer>
+</body>
+</html>

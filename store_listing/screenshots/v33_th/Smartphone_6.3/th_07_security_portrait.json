@@ -1,0 +1,29 @@
+{
+  "captureId": "th_07_security_portrait",
+  "scene": "07_security",
+  "language": "th",
+  "locale": "th-TH",
+  "package": "com.takumayamada22.pdfutility.sideload",
+  "versionCode": 33,
+  "versionName": "1.2.17-sideload",
+  "pdfSha256": "d375ae5bdf0de6b2c88ea65c4219b59390be84b7da162ff7eaaf9cdaefa75416",
+  "portrait": true,
+  "pageCount": 8,
+  "selectedIndices": [],
+  "pageOrder": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "api": 37,
+  "densityDpi": 320,
+  "screenWidthDp": 540,
+  "screenHeightDp": 960,
+  "checks": {},
+  "setup": "Real MainActivity; PDF loaded through production ViewModel API; toolbar\/dialog actions through Compose input"
+}

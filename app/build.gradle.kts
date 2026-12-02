@@ -14,8 +14,8 @@ android {
         applicationId = "com.takumayamada22.pdfutility"
         minSdk = 26
         targetSdk = 36
-        versionCode = 32
-        versionName = "1.2.16"
+        versionCode = 33
+        versionName = "1.2.17"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -176,7 +176,7 @@ tasks.register("preBundleDocumentationCheck") {
         val requiredLocales = listOf(
             "values", "values-de", "values-es", "values-fr", "values-in",
             "values-it", "values-ja", "values-ko", "values-ne", "values-pt",
-            "values-tl", "values-vi", "values-zh-rCN", "values-zh-rTW",
+            "values-th", "values-tl", "values-vi", "values-zh-rCN", "values-zh-rTW",
             "values-ms", "values-zh-rHK"
         )
         val missingLocales = requiredLocales.filter { locale ->

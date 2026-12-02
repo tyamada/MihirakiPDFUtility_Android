@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="other">ลบหน้าที่เลือก (%1$d หน้า) หรือไม่?</item>
+  </plurals>
+</resources>
