@@ -528,6 +528,50 @@
       "resource_folder": "values-tl",
       "reference_url": "https://diksiyonaryo.ph/search/simple",
       "reviewed_on": "2026-11-19"
+    },
+    {
+      "app": "Utility",
+      "file": "app/src/main/res/values-th/strings.xml",
+      "locale": "th",
+      "key": "app_name",
+      "source": "Mihiraki: PDF Utility",
+      "old": "Mihiraki: PDF Utility",
+      "reason": "Official application brand name kept identical across English and Thai store listings",
+      "resource_folder": "values-th",
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "app": "Utility",
+      "file": "app/src/main/res/values-th/strings.xml",
+      "locale": "th",
+      "key": "version_app_name",
+      "source": "Mihiraki: PDF Utility",
+      "old": "Mihiraki: PDF Utility",
+      "reason": "Official application brand name kept identical in version info dialog",
+      "resource_folder": "values-th",
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "app": "Utility",
+      "file": "app/src/main/res/values-th/strings.xml",
+      "locale": "th",
+      "key": "version_copyright",
+      "source": "© 2026 Takuma Yamada",
+      "old": "© 2026 Takuma Yamada",
+      "reason": "Copyright holder proper name and year",
+      "resource_folder": "values-th",
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "app": "Utility",
+      "file": "app/src/main/res/values-th/strings.xml",
+      "locale": "th",
+      "key": "help_tool_rtl_title",
+      "source": "RTL",
+      "old": "RTL",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-th",
+      "reviewed_on": "2026-12-02"
     }
   ],
   "reviewed_technical_loanword_sentences": [
