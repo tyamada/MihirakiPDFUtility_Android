@@ -23,9 +23,9 @@ For devices without Google Play or users who want to test direct APK installatio
 - Uses a separate package ID (`com.takumayamada22.pdfutility.sideload`), so it can coexist alongside the Google Play edition without overwriting its data.
 - All PDF editing features and the free Koyomi badge work identically; optional Play support purchases and Play in-app updates are disabled.
 
-## Latest closed-test release
+## Latest release
 
-Version: <!-- current-app-version:start -->1.2.17 (33)<!-- current-app-version:end -->. The 1.2.16 release fixes duplicate PDF extensions in save suggestions and clipped toolbar labels. The app loads the latest validated sample catalog, falling back to the saved catalog or bundled samples when unavailable. Verified downloaded PDFs are retained. The free Koyomi badge is awarded automatically through December 31, 2027 (JST); acquired badges remain after the deadline. Its notification is dismissed manually, and App info shows an enlarged badge and description. Alpha 1.2.16 (32) was published to selected testers on November 25, 2026 (JST), and Production 1.2.16 (32) is currently under Google Play review for 6 initial regions.
+Version: <!-- current-app-version:start -->1.2.17 (33)<!-- current-app-version:end -->. Version 1.2.17 adds full Thai (`th`) UI, public pages, and Play Store listing support, building on 1.2.16 (which fixed duplicate PDF extensions in save suggestions and clipped toolbar labels). The app loads the latest validated sample catalog, falling back to the saved catalog or bundled samples when unavailable. Verified downloaded PDFs are retained. The free Koyomi badge is awarded automatically through December 31, 2027 (JST); acquired badges remain after the deadline. Its notification is dismissed manually, and App info shows an enlarged badge and description. Production 1.2.16 (32) is live on Google Play in 48 countries/regions, and Production 1.2.17 (33) (with the Thai store listing) is currently under Google Play review.
 
 The bundled samples cover episodes 1–3 in 14 languages and 17 language/region variants. The latest online catalog also includes episode 4 in Japanese (52 PDFs as of November 28, 2026); later additions are loaded from each manifest entry’s download URL. Native and English region names are sorted by English name. Episode order is retained after restarting the app.
 
@@ -62,7 +62,7 @@ Explore how the application functions across different device types:
 
 ## 🌐 Multi-language Support
 
-14 languages supported, including Italian, Japanese, English, Korean, Chinese, German, French, Spanish, Portuguese, Vietnamese, Filipino, Nepali, and Indonesian.
+15 languages (17 locale variants) supported: English, Japanese, Korean, Chinese (Simplified, Traditional Taiwan, Traditional Hong Kong), German, French, Spanish, Portuguese, Italian, Vietnamese, Filipino, Nepali, Indonesian, Malay, and Thai.
 
 ## Sample PDFs
 
