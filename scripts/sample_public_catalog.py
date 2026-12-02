@@ -79,6 +79,7 @@ LABELS = {
     "fr": "Télécharger les PDF d’exemple", "es": "Descargar PDF de muestra", "pt": "Baixar PDFs de exemplo",
     "vi": "Tải PDF mẫu", "fil": "I-download ang mga sample na PDF", "ne": "नमुना PDF डाउनलोड",
     "id": "Unduh PDF contoh", "it": "Scarica PDF di esempio", "ms": "Panduan muat turun dalam bahasa Inggeris",
+    "th": "ดาวน์โหลด PDF ตัวอย่าง",
 }
 
 
@@ -98,7 +99,7 @@ def page_locale(path):
 
 def hub_url(path):
     language, anchor = page_locale(path)
-    return HUB + ("en" if language == "ms" else language) + "/" + ("#" + anchor if anchor else "")
+    return HUB + ("en" if language in ("ms", "th") else language) + "/" + ("#" + anchor if anchor else "")
 
 
 def guide(path):
