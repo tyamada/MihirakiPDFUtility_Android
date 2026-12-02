@@ -36,6 +36,20 @@ App Bundle (`bundleRelease` 等) をビルドする前に、アプリケーシ�
 
 ---
 
+## 🚀 アプリ公開後ルール (Post-Release README & GitHub Pages Rule)
+
+Google Play でアプリの新バージョン・ストア掲載情報・配信地域拡大が**公開（審査通過・配信開始）**された場合、または GitHub Releases でサイドロード版等を公開した場合は、速やかに以下の公開ドキュメントを最新状態へ更新してください。
+
+1. **README（`README.md` / `README_ja.md`）の更新**
+   - 公開済みバージョン番号・リリース状況（「審査中」→「公開済み」への更新）、配信国・地域数、主要な変更点、対応言語一覧、サイドロード APK リンク等を現状と一致させる。
+2. **GitHub Pages（`docs/*.html`）の更新**
+   - `docs/index.html` / `docs/index_ja.html` および各言語版ページ（`index_*.html` / `privacy_*.html` / `support_*.html`）の公開リンク・対応言語切替・サンプル PDF 案内・機能説明等を最新状態へ同期する。
+3. **検証とデプロイ確認**
+   - `python3 scripts/validate_public_pages.py`、`python3 scripts/verify_sample_release_assets.py`、`python3 scripts/update_docs_and_listings.py` を実行してエラーがないことを確認する。
+   - `main` ブランチへコミット・プッシュ後、GitHub Pages のビルド成功（`status: built`）および公開ページの表示（HTTP 200）を確認する。
+
+---
+
 ## ⚙️ 自動検証ルール (Gradle Task)
 
 Gradleビルドシステムには、App Bundleのビルド前（`bundle` タスク実行時）に自動的に実行される検証タスク `preBundleDocumentationCheck` が組み込まれています。
