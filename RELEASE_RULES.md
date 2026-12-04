@@ -50,6 +50,29 @@ Google Play でアプリの新バージョン・ストア掲載情報・配信�
 
 ---
 
+## ✅ プッシュ前ルール (Pre-Push Local CI Python Verification Rule)
+
+`git push` を実行する前に、必ずローカルで GitHub Actions（`.github/workflows/ci.yml`）と同一の **Python 検証・ユニットテスト全 13 項目** を実行し、すべてエラー 0（終了コード 0）で通過することを確認してください。出力を省略してエラーを見落とさないよう、`set -e` 下で全項目を確実に検証すること。
+
+```bash
+set -e
+python3 scripts/validate_localized_strings.py
+python3 scripts/validate_plurals.py
+python3 scripts/audit_english_residue.py
+python3 scripts/validate_store_metadata.py
+python3 scripts/validate_public_pages.py
+python3 scripts/verify_sample_release_assets.py
+python3 -m unittest discover -s scripts -p 'test_sample_public_catalog.py'
+python3 -m unittest discover -s scripts -p 'test_sample_pdf_inputs.py'
+python3 -m unittest discover -s scripts -p 'test_capture_store_screenshots.py'
+python3 -m unittest discover -s scripts -p 'test_review_store_screenshots.py'
+python3 scripts/update_docs_and_listings.py
+python3 -m unittest discover -s scripts -p 'test_run_device_tests_and_save.py'
+python3 -m unittest discover -s scripts -p 'test_update_docs_and_listings.py'
+```
+
+---
+
 ## ⚙️ 自動検証ルール (Gradle Task)
 
 Gradleビルドシステムには、App Bundleのビルド前（`bundle` タスク実行時）に自動的に実行される検証タスク `preBundleDocumentationCheck` が組み込まれています。
