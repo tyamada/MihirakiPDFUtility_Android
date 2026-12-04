@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">क्या चयनित पेज (%1$d) को हटाएँ?</item>
+    <item quantity="other">क्या चयनित पेजों (%1$d) को हटाएँ?</item>
+  </plurals>
+</resources>

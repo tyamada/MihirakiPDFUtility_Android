@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">Usunąć zaznaczoną stronę (%1$d)?</item>
+    <item quantity="few">Usunąć zaznaczone strony (%1$d)?</item>
+    <item quantity="many">Usunąć zaznaczone strony (%1$d)?</item>
+    <item quantity="other">Usunąć zaznaczone strony (%1$d)?</item>
+  </plurals>
+</resources>

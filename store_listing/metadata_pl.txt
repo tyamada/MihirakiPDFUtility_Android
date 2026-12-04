@@ -1,0 +1,39 @@
+【Nazwa aplikacji】
+Mihiraki: PDF Utility
+
+【Krótki opis】 (maks. 80 znaków)
+Łącz, dziel, obracaj i porządkuj pliki PDF do pracy, nauki i na co dzień.
+
+【Pełny opis】 (maks. 4000 znaków)
+Mihiraki PDF Utility to wszechstronne narzędzie, które pozwala z łatwością porządkować, łączyć, dzielić i edytować pliki PDF na urządzeniu z systemem Android. Świetnie sprawdza się w pracy, na studiach i przy dokumentach do złożenia, a także przy rozkładówkach dwustronicowych, mandze oraz zeskanowanych książkach.
+
+【Najważniejsze funkcje】
+■ Widok rozkładówki (Mihiraki)
+Wyświetlaj dwie strony obok siebie. Pełna obsługa kierunku czytania od prawej do lewej (RTL) dla japońskich książek i mangi.
+
+■ Zaawansowany podział stron
+Dziel rozkładówki dwustronicowe na pojedyncze strony. Obsługuje zarówno podział pionowy (lewo/prawo), jak i poziomy (góra/dół).
+
+■ Intuicyjna zmiana kolejności
+Porządkuj plik PDF, przeciągając miniatury. Łącz wiele plików, wstawiaj puste strony oraz wygodnie obracaj lub usuwaj wybrane strony.
+
+■ Przycinanie marginesów
+Usuwaj zbędne marginesy ze zeskanowanych dokumentów, określając procent przycięcia dla każdej krawędzi.
+
+■ Zabezpieczenia i metadane
+Obsługa plików PDF chronionych hasłem. Edytuj właściwości dokumentu, takie jak tytuł, autor, podtytuł i słowa kluczowe.
+
+■ Diagnostyka i dzienniki audytu
+Uruchamiaj szybkie testy diagnostyczne w aplikacji i przeglądaj lokalne dzienniki audytu (24-godzinne przechowywanie, ochrona prywatności bez transmisji zewnętrznej, możliwość udostępnienia).
+
+■ Gotowość do pracy na komputerze (ChromeOS)
+Ulepszona obsługa dużych ekranów i Chromebooków dzięki skrótom klawiszowym oraz menu kontekstowym myszy.
+
+■ Podgląd pełnoekranowy
+Przeglądaj strony w wysokiej rozdzielczości z płynnym powiększaniem gestem szczypania i przełączaniem stron przesunięciem palca.
+
+■ Obsługa wielu języków
+Obsługuje 14 języków, w tym angielski, włoski, japoński, koreański, chiński, niemiecki, francuski, hiszpański, portugalski i inne.
+
+■ Prywatność na pierwszym miejscu
+Całe przetwarzanie plików PDF odbywa się lokalnie na Twoim urządzeniu. Twoje pliki nigdy nie są przesyłane na żadne zewnętrzne serwery.

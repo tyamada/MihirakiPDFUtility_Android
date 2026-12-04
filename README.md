@@ -25,7 +25,7 @@ For devices without Google Play or users who want to test direct APK installatio
 
 ## Latest release
 
-Version: <!-- current-app-version:start -->1.2.17 (33)<!-- current-app-version:end -->. Version 1.2.17 adds full Thai (`th`) UI, public pages, and Play Store listing support, building on 1.2.16 (which fixed duplicate PDF extensions in save suggestions and clipped toolbar labels). The app loads the latest validated sample catalog, falling back to the saved catalog or bundled samples when unavailable. Verified downloaded PDFs are retained. The free Koyomi badge is awarded automatically through December 31, 2027 (JST); acquired badges remain after the deadline. Its notification is dismissed manually, and App info shows an enlarged badge and description. Production 1.2.17 (33) and all 17 Play Store listing locales (`ja-JP`, `en-US`, `ko-KR`, `zh-CN`, `zh-TW`, `zh-HK`, `th`, `de-DE`, `es-ES`, `fil`, `fr-FR`, `id`, `it-IT`, `ms`, `ne-NP`, `pt-BR`, `vi` — complete with smartphone, 7-inch tablet, and 10-inch tablet screenshots) are live on Google Play in 48 countries/regions as of December 4, 2026 (JST).
+Version: <!-- current-app-version:start -->1.2.18 (34)<!-- current-app-version:end -->. Version 1.2.18 adds full Polish (`pl`), Hindi (`hi`), Dutch (`nl`), Swedish (`sv`), and Czech (`cs`) UI, public pages, and Play Store listings, plus Latin American Spanish (`es-419`) store listing support (20 UI languages / 22 locales, 23 Play Store listing locales). Production 1.2.17 (33) and 17 Play Store listing locales are live on Google Play in 48 countries/regions, and Production 1.2.18 (34), 6 additional store listings (with smartphone, 7-inch, and 10-inch tablet screenshots), and 5 South American countries (Brazil, Chile, Colombia, Argentina, Peru; expanding to 53 countries/regions) are currently under Google Play review.
 
 The bundled samples cover episodes 1–3 in 14 languages and 17 language/region variants. The latest online catalog also includes episode 4 in Japanese (52 PDFs as of November 28, 2026); later additions are loaded from each manifest entry’s download URL. Native and English region names are sorted by English name. Episode order is retained after restarting the app.
 
@@ -62,7 +62,7 @@ Explore how the application functions across different device types:
 
 ## 🌐 Multi-language Support
 
-15 languages (17 locale variants) supported: English, Japanese, Korean, Chinese (Simplified, Traditional Taiwan, Traditional Hong Kong), German, French, Spanish, Portuguese, Italian, Vietnamese, Filipino, Nepali, Indonesian, Malay, and Thai.
+20 languages (22 locale variants) supported: English, Japanese, Korean, Chinese (Simplified, Traditional Taiwan, Traditional Hong Kong), German, French, Spanish, Portuguese, Italian, Vietnamese, Filipino, Nepali, Indonesian, Malay, Thai, Polish, Hindi, Dutch, Swedish, and Czech.
 
 ## Sample PDFs
 

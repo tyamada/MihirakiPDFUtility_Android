@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">De geselecteerde pagina (%1$d) verwijderen?</item>
+    <item quantity="other">De geselecteerde pagina\'s (%1$d) verwijderen?</item>
+  </plurals>
+</resources>

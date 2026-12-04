@@ -1,0 +1,39 @@
+【App Name】
+Mihiraki: PDF Utility
+
+【Short description】 (Max 80 chars)
+Slučujte, rozdělujte, otáčejte a řaďte PDF pro práci, studium i běžné dokumenty.
+
+【Full description】 (Max 4000 chars)
+Mihiraki PDF Utility je výkonný nástroj, který vám umožní snadno organizovat, slučovat, rozdělovat a upravovat soubory PDF na zařízení Android. Skvěle se hodí pro práci, studium, odevzdávané dokumenty i pro dvoustránky, mangu a naskenované knihy.
+
+【Hlavní funkce】
+■ Dvoustránkové zobrazení (Mihiraki)
+Prohlížejte dvě stránky vedle sebe. Plně podporuje směr čtení zprava doleva (RTL) pro japonské knihy a mangu.
+
+■ Pokročilé rozdělování stránek
+Rozdělte dvoustránky na jednotlivé stránky. Podporuje svislé (vlevo/vpravo) i vodorovné (nahoře/dole) rozdělení.
+
+■ Intuitivní změna pořadí
+Uspořádejte své PDF pouhým přetažením miniatur. Snadno slučujte více souborů, vkládejte prázdné stránky a otáčejte nebo mažte stránky.
+
+■ Ořez okrajů
+Odstraňte nepotřebné okraje z naskenovaných dokumentů zadáním procenta ořezu pro každou stranu.
+
+■ Zabezpečení a metadata
+Podpora souborů PDF chráněných heslem. Upravujte vlastnosti dokumentu, jako jsou název, autor, podtitul a klíčová slova.
+
+■ Diagnostika a protokoly auditu
+Spouštějte rychlé diagnostické testy v aplikaci a prohlížejte místní protokoly auditu (uchovávání 24 hodin, ochrana soukromí bez externího přenosu, možnost sdílení).
+
+■ Připraveno pro počítače (ChromeOS)
+Optimalizováno pro velké obrazovky a Chromebooky s klávesovými zkratkami a kontextovými nabídkami myši.
+
+■ Celoobrazovkový náhled
+Prohlížejte stránky ve vysokém rozlišení s plynulým přiblížením prsty a listováním přejetím.
+
+■ Vícejazyčná podpora
+Podporuje 14 jazyků včetně češtiny, angličtiny, italštiny, japonštiny, korejštiny, čínštiny, němčiny, francouzštiny, španělštiny, portugalštiny a dalších.
+
+■ Důraz na soukromí
+Veškeré zpracování PDF probíhá lokálně ve vašem zařízení. Vaše soubory se nikdy nenahrávají na žádné externí servery.
