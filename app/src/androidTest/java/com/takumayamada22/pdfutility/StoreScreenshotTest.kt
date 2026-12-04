@@ -61,7 +61,15 @@ class StoreScreenshotTest {
     }
     private fun click(id: Int) {
         val label = compose.activity.getString(id)
-        compose.onNodeWithContentDescription(label, useUnmergedTree = true).performClick()
+        val iconNodes = compose.onAllNodesWithContentDescription(label, useUnmergedTree = true).fetchSemanticsNodes()
+        if (iconNodes.isNotEmpty()) {
+            compose.onNodeWithContentDescription(label, useUnmergedTree = true).performClick()
+        } else {
+            val editMenu = compose.activity.getString(R.string.menu_edit)
+            compose.onNodeWithText(editMenu).performClick()
+            compose.waitForIdle()
+            compose.onNodeWithText(label).performClick()
+        }
         compose.waitForIdle()
     }
     @Test fun captureStoreScreenshots() {
