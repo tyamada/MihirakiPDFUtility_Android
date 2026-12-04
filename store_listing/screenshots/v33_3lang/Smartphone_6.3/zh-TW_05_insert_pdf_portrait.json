@@ -1,0 +1,40 @@
+{
+  "captureId": "zh-TW_05_insert_pdf_portrait",
+  "scene": "05_insert_pdf",
+  "language": "zh-TW",
+  "locale": "zh-TW",
+  "package": "com.takumayamada22.pdfutility.sideload",
+  "versionCode": 33,
+  "versionName": "1.2.17-sideload",
+  "pdfSha256": "91bbf0811957692eaae3aacf2633b49ffd2b42aa7787cc7f47f939d73a70d085",
+  "portrait": true,
+  "pageCount": 16,
+  "selectedIndices": [],
+  "pageOrder": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "api": 37,
+  "densityDpi": 320,
+  "screenWidthDp": 540,
+  "screenHeightDp": 960,
+  "checks": {
+    "appendedAndVerified": true,
+    "appendedPageCount": 8
+  },
+  "setup": "Real MainActivity; PDF loaded through production ViewModel API; toolbar\/dialog actions through Compose input"
+}

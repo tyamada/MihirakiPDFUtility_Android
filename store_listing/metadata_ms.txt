@@ -1,0 +1,39 @@
+【Nama Aplikasi】
+Mihiraki: PDF Utility
+
+【Penerangan ringkas】 (Maks. 80 aksara)
+Gabung, pisah, putar dan susun semula PDF untuk kerja, belajar dan dokumen.
+
+【Penerangan penuh】 (Maks. 4000 aksara)
+Mihiraki PDF Utility ialah alat berkuasa untuk menyusun, menggabungkan, memisahkan dan menyunting fail PDF dengan mudah pada peranti Android anda. Ia sesuai untuk tugasan kerja, pengajian, dokumen rasmi, serta paparan dua muka surat (Mihiraki), manga dan buku imbasan.
+
+【Ciri Utama】
+■ Paparan Dua Muka Surat (Mihiraki)
+Lihat dua muka surat bersebelahan. Menyokong sepenuhnya arah bacaan kanan-ke-kiri (RTL) untuk buku Jepun dan manga.
+
+■ Pemisahan Pintar
+Pisahkan halaman berganda kepada halaman tunggal. Menyokong arah pemisahan menegak (kiri/kanan) dan mendatar (atas/bawah).
+
+■ Penyusunan Semula Intuitif
+Susun PDF anda dengan hanya menyeret lakaran kecil (thumbnail). Gabungkan beberapa fail, sisipkan halaman kosong, serta putar atau padam halaman dengan mudah.
+
+■ Pemotongan Jidar
+Potong jidar berlebihan daripada dokumen imbasan dengan menetapkan peratusan bagi setiap sisi.
+
+■ Keselamatan & Metadata
+Menyokong fail PDF yang dilindungi kata laluan. Sunting sifat dokumen seperti Tajuk, Pengarang, Subjek dan Kata Kunci.
+
+■ Diagnostik & Log Audit
+Jalankan ujian diagnostik pantas dalam aplikasi dan semak log audit setempat (disimpan selama 24 jam, tiada penghantaran luaran automatik, boleh dikongsi secara manual).
+
+■ Sedia untuk Desktop (ChromeOS)
+Dioptimumkan untuk skrin besar dan Chromebook dengan pintasan papan kekunci serta menu konteks tetikus.
+
+■ Pratonton Skrin Penuh
+Semak halaman dalam resolusi tinggi dengan zum cubit yang lancar dan navigasi leret.
+
+■ Sokongan Pelbagai Bahasa
+Menyokong 15 bahasa termasuk Bahasa Melayu, Bahasa Inggeris, Jepun, Korea, Cina, Jerman, Perancis, Sepanyol, Itali, Portugis, Thai dan banyak lagi.
+
+■ Mengutamakan Privasi
+Semua pemprosesan PDF dilakukan secara setempat pada peranti anda. Fail anda tidak pernah dimuat naik ke pelayan luaran.

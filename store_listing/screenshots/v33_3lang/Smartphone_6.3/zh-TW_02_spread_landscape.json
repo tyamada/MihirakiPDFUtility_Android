@@ -1,0 +1,29 @@
+{
+  "captureId": "zh-TW_02_spread_landscape",
+  "scene": "02_spread",
+  "language": "zh-TW",
+  "locale": "zh-TW",
+  "package": "com.takumayamada22.pdfutility.sideload",
+  "versionCode": 33,
+  "versionName": "1.2.17-sideload",
+  "pdfSha256": "91bbf0811957692eaae3aacf2633b49ffd2b42aa7787cc7f47f939d73a70d085",
+  "portrait": false,
+  "pageCount": 8,
+  "selectedIndices": [],
+  "pageOrder": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "api": 37,
+  "densityDpi": 320,
+  "screenWidthDp": 960,
+  "screenHeightDp": 540,
+  "checks": {},
+  "setup": "Real MainActivity; PDF loaded through production ViewModel API; toolbar\/dialog actions through Compose input"
+}

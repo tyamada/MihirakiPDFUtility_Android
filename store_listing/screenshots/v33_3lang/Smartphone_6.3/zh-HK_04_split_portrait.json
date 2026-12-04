@@ -1,0 +1,26 @@
+{
+  "captureId": "zh-HK_04_split_portrait",
+  "scene": "04_split",
+  "language": "zh-HK",
+  "locale": "zh-HK",
+  "package": "com.takumayamada22.pdfutility.sideload",
+  "versionCode": 33,
+  "versionName": "1.2.17-sideload",
+  "pdfSha256": "a337dff4adbb4d1c86e8df5077e90c4ccd09e8123f585c22b3f01b3b46510812",
+  "portrait": true,
+  "pageCount": 1,
+  "selectedIndices": [
+    0
+  ],
+  "pageOrder": [
+    1
+  ],
+  "api": 37,
+  "densityDpi": 320,
+  "screenWidthDp": 540,
+  "screenHeightDp": 960,
+  "checks": {
+    "splitAndVerified": true
+  },
+  "setup": "Real MainActivity; PDF loaded through production ViewModel API; toolbar\/dialog actions through Compose input"
+}
