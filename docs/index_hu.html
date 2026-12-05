@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mihiraki: PDF Utility - PDF-szerkesztő Androidra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="lang-toggle">
+        <select aria-label="Nyelv" onchange="location.href=this.value;">
+            <option value="index.html">English</option>
+            <option value="index_ja.html">日本語 (Japanese)</option>
+            <option value="index_ko.html">한국어 (Korean)</option>
+            <option value="index_zh.html">简体中文 (Simplified Chinese)</option>
+            <option value="index_zh_tw.html">繁體中文 (台灣)</option>
+            <option value="index_zh_hk.html">繁體中文 (香港)</option>
+            <option value="index_de.html">Deutsch (German)</option>
+            <option value="index_fr.html">Français (French)</option>
+            <option value="index_es.html">Español (Spanish)</option>
+            <option value="index_pt.html">Português (Portuguese)</option>
+            <option value="index_it.html">Italiano (Italian)</option>
+            <option value="index_vi.html">Tiếng Việt (Vietnamese)</option>
+            <option value="index_tl.html">Filipino (Tagalog)</option>
+            <option value="index_ne.html">नेपाली (Nepali)</option>
+            <option value="index_in.html">Bahasa Indonesia</option>
+            <option value="index_ms.html">Bahasa Melayu</option>
+            <option value="index_th.html">ไทย (Thai)</option>
+            <option value="index_pl.html">Polski (Polish)</option>
+            <option value="index_hi.html">हिन्दी (Hindi)</option>
+            <option value="index_nl.html">Nederlands (Dutch)</option>
+            <option value="index_sv.html">Svenska (Swedish)</option>
+            <option value="index_cs.html">Čeština (Czech)</option>
+            <option value="index_hu.html" selected>Magyar (Hungarian)</option>
+            <option value="index_ro.html">Română (Romanian)</option>
+        </select>
+    </div>
+
+    <div class="nav">
+        <a href="index_hu.html">Kezdőlap</a>
+        <a href="privacy_hu.html">Adatvédelmi irányelvek</a>
+        <a href="support_hu.html">Támogatás</a>
+    </div>
+
+    <header>
+        <img src="icon/MihirakiPDFUtility-icon-512.png" alt="Mihiraki: PDF Utility ikon" style="max-width: 100px; height: auto;">
+        <h1 style="text-align: center;">Mihiraki: PDF Utility</h1>
+        <p class="tagline">Rendszerezze, egyesítse, ossza fel, forgassa és szerkessze PDF-fájljait munkához, tanuláshoz és mangákhoz intuitív eszközökkel.</p>
+        <p style="text-align: center; margin-top: 1rem;"><a href="https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.19-sideload-test.1" style="display: inline-block; background-color: #007074; color: #fff; padding: 0.65rem 1.25rem; border-radius: 8px; text-decoration: none; font-weight: bold;">Sideload APK tesztverzió (GitHub)</a></p>
+    </header>
+
+    <section id="about">
+        <h2 style="text-align: center;">Az alkalmazásról</h2>
+        <div class="content-area">
+            <p>A Mihiraki PDF Utility egy sokoldalú eszköz olvasók és dokumentumokkal dolgozók számára. Akár szkennelt könyveket rendszerez, akár dokumentumokat egyesít vagy oldalakat rendez át, az intuitív felület gyors és kényelmes munkát biztosít Android-eszközén.</p>
+            <p>
+                <img src="images/feature-graphic-en.png" alt="Főbb funkciók áttekintése" style="width: 80%; margin-top: 20px; border-radius: 10px;">
+            </p>
+        </div>
+    </section>
+
+    <section id="features">
+        <h2 style="text-align: center;">Főbb funkciók</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Kétoldalas nézet (Mihiraki)</h3>
+                <p>Tekintsen meg két oldalt egymás mellett. Támogatja a balról jobbra (LTR) és a jobbról balra (RTL) olvasási irányt mangákhoz és japán könyvekhez.</p>
+                <img src="screenshots/smartphone/en_phone_02_spread_landscape.png" alt="Kétoldalas nézet példa (okostelefon)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>Intelligens oldalfelosztás</h3>
+                <p>Könnyedén bonthatja a kétoldalas oldalakat egyes oldalakra. Támogatja a függőleges (bal/jobb) és a vízszintes (felső/alsó) felosztást is.</p>
+                <img src="screenshots/tablet_10/en_tablet10_01_page_grid_landscape.png" alt="Oldalfelosztás példa (táblagép)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>Átrendezés húzással</h3>
+                <p>Rendszerezze PDF-fájlját egyszerűen a bélyegképek húzásával. Mozgasson egyetlen vagy egyszerre több oldalt is.</p>
+                <img src="screenshots/smartphone/en_phone_03_page_edit_portrait.png" alt="Oldalak átrendezése példa (okostelefon)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>PDF-ek egyesítése és hozzáfűzése</h3>
+                <p>Egyesítsen több PDF-fájlt egyetlen dokumentumba, szúrjon be üres oldalakat, és forgassa el kényelmesen a kijelölt oldalakat.</p>
+                <img src="screenshots/tablet_7/en_tablet7_05_insert_pdf_landscape.png" alt="PDF-ek egyesítése példa (táblagép)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>Diagnosztika és naplók</h3>
+                <p>Futtasson beépített diagnosztikai és teljesítményteszteket, és tekintse át az adatvédelmet biztosító helyi műveleti naplókat (24 órás megőrzés, offline feldolgozás, automatikus külső adatátvitel nélkül).</p>
+            </div>
+            <div class="feature-card">
+                <h3>Adaptív menü és testreszabás</h3>
+                <p>Automatikus elrendezés-illeszkedés: vízszintes menüsor 840 dp vagy szélesebb képernyőkön, alsó menüpanel kisebb kijelzőkön, valamint testreszabható eszköztárgombok az Opciók menüben.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Interaktív bemutató útmutató</h3>
+                <p>Lépésről lépésre útmutató új felhasználóknak „Ne jelenjen meg újra” opcióval, gyors minta PDF kipróbálással és bármikor újraindítható eléréssel a Súgóból.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="device-showcase">
+        <h2 style="text-align: center;">Minden eszközre optimalizálva</h2>
+        <p style="text-align: center;">Okostelefonokon, táblagépeken és asztali környezetekben – például ChromeOS-en – egyaránt gördülékeny használatra tervezve.</p>
+        <div style="text-align: center; margin-top: 30px;">
+            <img src="screenshots/smartphone/en_phone_06_properties_portrait.png" alt="Okostelefonos példa" style="width: 30%; margin: 10px;">
+            <img src="screenshots/tablet_10/en_tablet10_06_properties_landscape.png" alt="Táblagépes példa" style="width: 30%; margin: 10px;">
+            <img src="screenshots/chromebook/en_desktop_06_properties_landscape.png" alt="Chromebook példa" style="width: 30%; margin: 10px;">
+        </div>
+    </section>
+
+    <section id="sample-pdfs">
+        <h2 style="text-align: center;">Minta PDF-ek</h2>
+        <div class="content-area" style="max-width: 800px; margin: 0 auto; text-align: left;">
+            <p style="text-align: center;">Töltsön le minta mangát PDF formátumban az alkalmazás kipróbálásához:</p>
+            <p>Összesen 51 fájl érhető el 14 nyelven (17 nyelvi változatban), nyelvenként 3 fejezettel. A letöltött fájlokat méret és SHA-256 ellenőrzőösszeg alapján ellenőrzi az alkalmazás, a meglévő fájlok pedig megmaradnak.</p>
+            <p class="sample-hub"><a href="https://tyamada.github.io/manga-prompt-kit/samples/en/">Minta PDF-ek letöltése</a></p>
+            <div style="margin-top: 20px; font-size: 0.9em; line-height: 1.6; border-top: 1px solid #ddd; padding-top: 15px;">
+                <p><strong>„The Try-It Club” 1–3. fejezet</strong><br>
+                © 2026 Komairo Hiyori</p>
+                <p>A mű azon részei, amelyek felett a kiadó szerzői joggal rendelkezik, a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> licenc alatt érhetők el.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="video-guides">
+        <h2>Videós útmutatók</h2>
+        <p>A videós útmutatók angol nyelvűek, és a YouTube-on nyílnak meg.</p>
+        <ul>
+            <li><a href="https://www.youtube.com/playlist?list=PLa-QGEwHSDRo">Videós útmutató lejátszási lista (5 videó)</a></li>
+        </ul>
+    </section>
+
+    <footer style="text-align: center; margin-top: 50px; padding: 20px; border-top: 1px solid #ccc;">
+        <p>&copy; 2026 Takuma Yamada. Built with Jetpack Compose.</p>
+    </footer>
+</body>
+</html>

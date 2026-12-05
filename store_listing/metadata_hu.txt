@@ -1,0 +1,39 @@
+【App Name】
+Mihiraki: PDF Utility
+
+【Short description】 (Max 80 chars)
+PDF-ek egyesítése, felosztása, forgatása és rendezése munkához és tanuláshoz.
+
+【Full description】 (Max 4000 chars)
+A Mihiraki PDF Utility egy hatékony eszköz, amellyel könnyedén rendszerezheti, egyesítheti, feloszthatja és szerkesztheti PDF-fájljait Android-eszközén. Ideális munkához, tanuláshoz, beadandó dokumentumokhoz, valamint kétoldalas nézethez, mangákhoz és szkennelt könyvekhez.
+
+【Főbb funkciók】
+■ Kétoldalas (Mihiraki) nézet
+Tekintsen meg két oldalt egymás mellett. Teljes mértékben támogatja a jobbról balra (RTL) olvasási irányt japán könyvekhez és mangákhoz.
+
+■ Fejlett oldalfelosztás
+Ossza fel a kétoldalas oldalakat egyes oldalakra. Támogatja a függőleges (bal/jobb) és a vízszintes (felső/alsó) felosztási irányt is.
+
+■ Intuitív átrendezés
+Rendszerezze PDF-fájlját egyszerűen a bélyegképek húzásával. Egyesítsen több fájlt, szúrjon be üres oldalakat, és forgasson vagy töröljön oldalakat könnyedén.
+
+■ Margók levágása
+Vágja le a felesleges margókat a szkennelt dokumentumokról az egyes oldalakra megadott százalékos értékekkel.
+
+■ Biztonság és metaadatok
+Jelszóval védett PDF-ek támogatása. Szerkessze a dokumentum tulajdonságait, például a címet, szerzőt, témát és kulcsszavakat.
+
+■ Diagnosztika és naplók
+Futtasson gyors alkalmazáson belüli diagnosztikai teszteket, és tekintse át a helyi naplókat (24 órás megőrzés, adatvédelemmel, külső adatátvitel nélkül, megosztható formában).
+
+■ Asztali környezetre kész (ChromeOS)
+Nagy képernyőkre és Chromebookokra optimalizálva billentyűparancsokkal és egér helyi menükkel.
+
+■ Teljes képernyős előnézet
+Vizsgálja meg az oldalakat nagy felbontásban gördülékeny kétujjas nagyítással és lapozással.
+
+■ Többnyelvű támogatás
+Több nyelvet támogat, köztük az angolt, olaszt, japánt, koreait, kínait, németet, franciát, spanyolt, portugált, magyart és sok mást.
+
+■ Adatvédelemre tervezve
+Minden PDF-feldolgozás helyben, az Ön eszközén történik. Fájljai soha nem kerülnek külső szerverekre.

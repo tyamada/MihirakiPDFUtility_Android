@@ -2,7 +2,7 @@
 
 製品版は一般公開前です。2026-11-23時点の公開状況とXのテスト案内は[公開準備記録](docs/PRODUCTION_DISTRIBUTION_PLAN_2026-11-15.ja.md)を参照してください。
 
-[![サイドロード試験公開 APK](https://img.shields.io/badge/GitHub%20Releases-%E8%A9%A6%E9%A8%93%E5%85%AC%E9%96%8B%20APK-blue?style=flat&logo=android&logoColor=white)](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.18-sideload-test.1)
+[![サイドロード試験公開 APK](https://img.shields.io/badge/GitHub%20Releases-%E8%A9%A6%E9%A8%93%E5%85%AC%E9%96%8B%20APK-blue?style=flat&logo=android&logoColor=white)](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.19-sideload-test.1)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
 Android向けの強力で直感的なPDFユーティリティアプリです。仕事・学業・提出書類のPDF整理や、**見開き（2ページスプレッド表示）**による自炊書籍・漫画の管理に最適です。
@@ -19,14 +19,14 @@ Android向けの強力で直感的なPDFユーティリティアプリです。�
 
 ## サイドロード試験公開 APK（Pre-release）
 
-Google Play を利用できない環境や直接 APK インストールを試したい方向けに、[GitHub Releases（`v1.2.18-sideload-test.1`）](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.18-sideload-test.1) でサイドロード用 APK と `SHA256SUMS`・署名証明書フィンガープリントを試験公開しています。
+Google Play を利用できない環境や直接 APK インストールを試したい方向けに、[GitHub Releases（`v1.2.19-sideload-test.1`）](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.19-sideload-test.1) でサイドロード用 APK と `SHA256SUMS`・署名証明書フィンガープリントを試験公開しています。
 
 - Google Play 版とは別のパッケージ ID（`com.takumayamada22.pdfutility.sideload`）を使用しているため、Play 版と共存できます。
 - PDF 編集機能および無料こよみバッジはすべて同様に利用できます（任意の Play 応援購入・Play アプリ内更新は無効）。
 
 ## 最新リリース
 
-版情報：<!-- current-app-version:start -->1.2.18 (34)<!-- current-app-version:end -->。1.2.18ではポーランド語（`pl`）・ヒンディー語（`hi`）・オランダ語（`nl`）・スウェーデン語（`sv`）・チェコ語（`cs`）の5言語UI・公開ページ・ストア掲載情報、および中南米スペイン語（`es-419`）ストア掲載に対応しました（全20言語・22ロケールUI／23ストア掲載言語）。製品版 1.2.18（34）・全23言語のストア掲載情報（スマホ・7インチ／10インチタブレット用スクリーンショット完備）・53か国・地域（ブラジル・チリ・コロンビア・アルゼンチン・ペルーを追加）は、2026年12月4日（日本時間）に Google Play で公開済みです。
+版情報：<!-- current-app-version:start -->1.2.19 (35)<!-- current-app-version:end -->。1.2.19ではハンガリー語（`hu`）・ルーマニア語（`ro`）の2言語UI・公開ページ・ストア掲載情報に対応しました（全22言語・24ロケールUI／25ストア掲載言語）。製品版 1.2.18（34）・23言語のストア掲載情報は53か国・地域で公開済み（バッチB 6か国追加で59か国へ拡大申請済み）で、製品版 1.2.19（35）および `hu-HU` / `ro` ストア掲載情報（スマホ・7インチ／10インチタブレット用スクリーンショット完備）は Google Play 審査中です。
 
 同梱サンプル漫画は14言語・17言語地域区分×第1〜3話です。最新版オンライン一覧には日本語の第4話も含まれます（2026年11月28日時点で52冊）。追加作品はJSONの各項目の取得URLから読み込みます。地域名は原語と英語名を併記し、英語名順に表示します。第1話順／最新話順の選択は再起動後も保持します。
 
@@ -63,7 +63,7 @@ Google Play を利用できない環境や直接 APK インストールを試し
 
 ## 🌐 多言語サポート
 
-日本語、英語、韓国語、中国語（簡体字・繁体字台湾・繁体字香港）、ドイツ語、フランス語、スペイン語、ポルトガル語、イタリア語、ベトナム語、タガログ語（フィリピン語）、ネパール語、インドネシア語、マレー語、タイ語、ポーランド語、ヒンディー語、オランダ語、スウェーデン語、チェコ語の20言語（22ロケール）に対応しています。
+日本語、英語、韓国語、中国語（簡体字・繁体字台湾・繁体字香港）、ドイツ語、フランス語、スペイン語、ポルトガル語、イタリア語、ベトナム語、タガログ語（フィリピン語）、ネパール語、インドネシア語、マレー語、タイ語、ポーランド語、ヒンディー語、オランダ語、スウェーデン語、チェコ語、ハンガリー語、ルーマニア語の22言語（24ロケール）に対応しています。
 
 ## サンプルPDF
 

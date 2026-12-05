@@ -1,0 +1,39 @@
+【App Name】
+Mihiraki: PDF Utility
+
+【Short description】 (Max 80 chars)
+Îmbină, împarte, rotește și reordonează PDF-uri pentru muncă și studiu.
+
+【Full description】 (Max 4000 chars)
+Mihiraki PDF Utility este un instrument puternic, conceput pentru a te ajuta să organizezi, să îmbini, să împarți și să editezi fără efort fișiere PDF pe dispozitivul tău Android. Este ideal pentru muncă, studii universitare, documente oficiale, dar și pentru vizualizări pe două pagini, manga și cărți scanate.
+
+【Funcții principale】
+■ Vizualizare pe două pagini (Mihiraki)
+Afișează două pagini una lângă alta. Oferă suport complet pentru direcția de citire de la dreapta la stânga (RTL) pentru cărți japoneze și manga.
+
+■ Împărțire avansată
+Împarte paginile duble în pagini individuale. Oferă suport atât pentru împărțire verticală (Stânga/Dreapta), cât și orizontală (Sus/Jos).
+
+■ Reordonare intuitivă
+Organizează-ți fișierul PDF pur și simplu trăgând miniaturile. Îmbină mai multe fișiere, inserează pagini goale și rotește sau șterge pagini cu ușurință.
+
+■ Decupare margini
+Elimină marginile inutile ale documentelor scanate specificând un procent pentru fiecare latură.
+
+■ Securitate și metadate
+Suport pentru fișiere PDF protejate cu parolă. Editează proprietățile documentului precum Titlu, Autor, Subtitlu și Cuvinte cheie.
+
+■ Diagnostic și jurnale de audit
+Rulează rapid teste de diagnostic în aplicație și consultă jurnalele locale de audit (păstrare 24 de ore, protejate pentru confidențialitate fără transmisii externe, partajabile).
+
+■ Pregătit pentru desktop (ChromeOS)
+Optimizat pentru ecrane mari și Chromebook-uri, cu scurtături de tastatură și meniuri contextuale pentru mouse.
+
+■ Previzualizare pe tot ecranul
+Inspectează paginile la rezoluție înaltă cu zoom fluid prin ciupire și navigare prin glisare.
+
+■ Suport multilingv
+Oferă suport pentru 14 limbi, inclusiv engleză, italiană, japoneză, coreeană, chineză, germană, franceză, spaniolă, portugheză și altele.
+
+■ Axat pe confidențialitate
+Toată procesarea fișierelor PDF se desfășoară local pe dispozitivul tău. Fișierele tale nu sunt niciodată încărcate pe servere externe.
