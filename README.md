@@ -25,7 +25,7 @@ For devices without Google Play or users who want to test direct APK installatio
 
 ## Latest release
 
-Version: <!-- current-app-version:start -->1.2.19 (35)<!-- current-app-version:end -->. Version 1.2.19 adds full Hungarian (`hu`) and Romanian (`ro`) UI, public pages, and Play Store listings (22 UI languages / 24 locales, 25 Play Store listing locales). Production 1.2.18 (34) and 23 Play Store listing locales are live on Google Play in 53 countries/regions (with Batch B 6-country expansion to 59 regions submitted), and Production 1.2.19 (35) with `hu-HU` and `ro` store listings (including smartphone, 7-inch, and 10-inch tablet screenshots) is currently under Google Play review.
+Version: <!-- current-app-version:start -->1.2.19 (35)<!-- current-app-version:end -->. Version 1.2.19 adds full Hungarian (`hu`) and Romanian (`ro`) UI, public pages, and Play Store listings (22 UI languages / 24 locales, 25 Play Store listing locales). Production 1.2.19 (35), all 25 Play Store listing locales (complete with smartphone, 7-inch, and 10-inch tablet screenshots), and 59 countries/regions (including Ecuador, Uruguay, Costa Rica, South Africa, Panama, and the Dominican Republic) are live on Google Play as of December 6, 2026 (JST).
 
 The bundled samples cover episodes 1–3 in 14 languages and 17 language/region variants. The latest online catalog also includes episode 4 in Japanese (52 PDFs as of November 28, 2026); later additions are loaded from each manifest entry’s download URL. Native and English region names are sorted by English name. Episode order is retained after restarting the app.
 
