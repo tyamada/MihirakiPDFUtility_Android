@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">Να διαγραφεί η επιλεγμένη σελίδα (%1$d);</item>
+    <item quantity="other">Να διαγραφούν οι επιλεγμένες σελίδες (%1$d);</item>
+  </plurals>
+</resources>

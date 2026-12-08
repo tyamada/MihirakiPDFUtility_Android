@@ -84,6 +84,8 @@ LABELS = {
     "nl": "Voorbeeld-PDF’s downloaden", "sv": "Ladda ned exempel-PDF:er",
     "cs": "Stáhnout ukázkové PDF",
     "hu": "Minta PDF-ek letöltése", "ro": "Descarcă PDF-uri de exemplu",
+    "el": "Λήψη δειγμάτων PDF", "da": "Download eksempel-PDF’er",
+    "nb": "Last ned eksempel-PDF-er", "fi": "Lataa esimerkki-PDF-tiedostot",
 }
 
 
@@ -103,7 +105,7 @@ def page_locale(path):
 
 def hub_url(path):
     language, anchor = page_locale(path)
-    return HUB + ("en" if language in ("ms", "th", "pl", "hi", "nl", "sv", "cs", "hu", "ro") else language) + "/" + ("#" + anchor if anchor else "")
+    return HUB + ("en" if language in ("ms", "th", "pl", "hi", "nl", "sv", "cs", "hu", "ro", "el", "da", "nb", "fi") else language) + "/" + ("#" + anchor if anchor else "")
 
 
 def guide(path):

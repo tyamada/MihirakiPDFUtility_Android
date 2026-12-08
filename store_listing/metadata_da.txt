@@ -1,0 +1,39 @@
+【App Name】
+Mihiraki: PDF Utility
+
+【Short description】 (Max 80 chars)
+Flet, opdel, rotér og omarranger PDF'er til arbejde, studier og hverdagen.
+
+【Full description】 (Max 4000 chars)
+Mihiraki PDF Utility er et effektivt værktøj, der hjælper dig med nemt at organisere, flette, opdele og redigere PDF-filer på din Android-enhed. Appen er ideel til arbejde, studier og afleveringsdokumenter samt tosidede opslag, manga og indscannede bøger.
+
+【Hovedfunktioner】
+■ Opslagsvisning (Mihiraki)
+Se to sider side om side. Understøtter fuldt ud højre-til-venstre (RTL) læseretning til japanske bøger og manga.
+
+■ Avanceret sideopdeling
+Opdel tosidede opslag i enkeltsider. Understøtter både lodret (venstre/højre) og vandret (øverst/nederst) opdeling.
+
+■ Intuitiv omarrangering
+Organisér din PDF ved blot at trække i miniaturerne. Flet flere filer, indsæt tomme sider, og rotér eller slet sider med lethed.
+
+■ Beskæring af margener
+Fjern unødvendige margener fra indscannede dokumenter ved at angive en procentdel for hver side.
+
+■ Sikkerhed og metadata
+Understøttelse af adgangskodebeskyttede PDF'er. Redigér dokumentegenskaber som titel, forfatter, emne og nøgleord.
+
+■ Diagnostik og revisionslogfiler
+Kør hurtige diagnostiktests i appen, og gennemgå lokale revisionslogfiler (24 timers opbevaring, privatlivsbeskyttet uden ekstern overførsel, kan deles).
+
+■ Klar til skrivebord (ChromeOS)
+Optimeret til store skærme og Chromebooks med tastaturgenveje og højrekliksmenuer.
+
+■ Forhåndsvisning i fuld skærm
+Gennemgå sider i høj opløsning med jævn knib-for-at-zoome og strygenavigation.
+
+■ Understøttelse af flere sprog
+Understøtter 14 sprog, herunder engelsk, italiensk, japansk, koreansk, kinesisk, tysk, fransk, spansk, portugisisk m.fl.
+
+■ Fokus på privatliv
+Al PDF-behandling foregår lokalt på din enhed. Dine filer uploades aldrig til eksterne servere.

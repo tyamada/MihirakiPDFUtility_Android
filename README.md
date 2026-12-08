@@ -2,7 +2,7 @@
 
 Production is not publicly released. See the [publication-readiness and X test-announcement record (Japanese)](docs/PRODUCTION_DISTRIBUTION_PLAN_2026-11-15.ja.md) for the November 23, 2026 check.
 
-[![Sideload Trial APK](https://img.shields.io/badge/GitHub%20Releases-Trial%20APK-blue?style=flat&logo=android&logoColor=white)](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.19-sideload-test.1)
+[![Sideload Trial APK](https://img.shields.io/badge/GitHub%20Releases-Trial%20APK-blue?style=flat&logo=android&logoColor=white)](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.20-sideload-test.1)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
 A powerful and intuitive PDF utility for Android, specializing in organizing work, studies, submission documents, scanned books, and manga with **Mihiraki (two-page spread view)**.
@@ -18,14 +18,14 @@ These videos are in English and open on YouTube.
 
 ## Sideload Trial APK (Pre-release)
 
-For devices without Google Play or users who want to test direct APK installation, a trial sideload APK with `SHA256SUMS` and signing certificate fingerprint is available on [GitHub Releases (`v1.2.19-sideload-test.1`)](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.19-sideload-test.1).
+For devices without Google Play or users who want to test direct APK installation, a trial sideload APK with `SHA256SUMS` and signing certificate fingerprint is available on [GitHub Releases (`v1.2.20-sideload-test.1`)](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.20-sideload-test.1).
 
 - Uses a separate package ID (`com.takumayamada22.pdfutility.sideload`), so it can coexist alongside the Google Play edition without overwriting its data.
 - All PDF editing features and the free Koyomi badge work identically; optional Play support purchases and Play in-app updates are disabled.
 
 ## Latest release
 
-Version: <!-- current-app-version:start -->1.2.19 (35)<!-- current-app-version:end -->. Version 1.2.19 adds full Hungarian (`hu`) and Romanian (`ro`) UI, public pages, and Play Store listings (22 UI languages / 24 locales, 25 Play Store listing locales). Production 1.2.19 (35), all 25 Play Store listing locales (complete with smartphone, 7-inch, and 10-inch tablet screenshots), and 71 countries/regions (including Batch C–E: Guatemala, Paraguay, Bolivia, El Salvador, Honduras, Nicaragua, Iceland, Jamaica, Trinidad and Tobago, Bahamas, Bermuda, and Belize) are live on Google Play as of December 8, 2026 (JST).
+Version: <!-- current-app-version:start -->1.2.20 (36)<!-- current-app-version:end -->. Version 1.2.20 adds full Greek (`el`), Danish (`da`), Norwegian Bokmål (`nb`), and Finnish (`fi`) UI, public pages, and Play Store listings (26 UI languages / 28 locales, 29 Play Store listing locales). Production 1.2.19 (35) and 25 Play Store listing locales are live on Google Play in 71 countries/regions, and Production 1.2.20 (36), 4 additional store listings (`el-GR`, `da-DK`, `no-NO`, `fi-FI` — complete with smartphone, 7-inch, and 10-inch tablet screenshots), and 12 additional countries/regions (expanding to 83 countries/regions) are currently under Google Play review.
 
 The bundled samples cover episodes 1–3 in 14 languages and 17 language/region variants. The latest online catalog also includes episode 4 in Japanese (52 PDFs as of November 28, 2026); later additions are loaded from each manifest entry’s download URL. Native and English region names are sorted by English name. Episode order is retained after restarting the app.
 
@@ -62,7 +62,7 @@ Explore how the application functions across different device types:
 
 ## 🌐 Multi-language Support
 
-22 languages (24 locale variants) supported: English, Japanese, Korean, Chinese (Simplified, Traditional Taiwan, Traditional Hong Kong), German, French, Spanish, Portuguese, Italian, Vietnamese, Filipino, Nepali, Indonesian, Malay, Thai, Polish, Hindi, Dutch, Swedish, Czech, Hungarian, and Romanian.
+26 languages (28 locale variants) supported: English, Japanese, Korean, Chinese (Simplified, Traditional Taiwan, Traditional Hong Kong), German, French, Spanish, Portuguese, Italian, Vietnamese, Filipino, Nepali, Indonesian, Malay, Thai, Polish, Hindi, Dutch, Swedish, Czech, Hungarian, Romanian, Greek, Danish, Norwegian Bokmål, and Finnish.
 
 ## Sample PDFs
 
