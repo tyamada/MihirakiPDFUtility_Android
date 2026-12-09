@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mihiraki: PDF Utility - Android-এর জন্য PDF এডিটর</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="lang-toggle">
+        <select aria-label="ভাষা" onchange="location.href=this.value;">
+            <option value="index.html">English</option>
+            <option value="index_ja.html">日本語 (Japanese)</option>
+            <option value="index_ko.html">한국어 (Korean)</option>
+            <option value="index_zh.html">简体中文 (Simplified Chinese)</option>
+            <option value="index_zh_tw.html">繁體中文 (台灣)</option>
+            <option value="index_zh_hk.html">繁體中文 (香港)</option>
+            <option value="index_de.html">Deutsch (German)</option>
+            <option value="index_fr.html">Français (French)</option>
+            <option value="index_es.html">Español (Spanish)</option>
+            <option value="index_pt.html">Português (Portuguese)</option>
+            <option value="index_it.html">Italiano (Italian)</option>
+            <option value="index_vi.html">Tiếng Việt (Vietnamese)</option>
+            <option value="index_tl.html">Filipino (Tagalog)</option>
+            <option value="index_ne.html">नेपाली (Nepali)</option>
+            <option value="index_in.html">Bahasa Indonesia</option>
+            <option value="index_ms.html">Bahasa Melayu</option>
+            <option value="index_th.html">ไทย (Thai)</option>
+            <option value="index_pl.html">Polski (Polish)</option>
+            <option value="index_hi.html">हिन्दी (Hindi)</option>
+            <option value="index_nl.html">Nederlands (Dutch)</option>
+            <option value="index_sv.html">Svenska (Swedish)</option>
+            <option value="index_cs.html">Čeština (Czech)</option>
+            <option value="index_hu.html">Magyar (Hungarian)</option>
+            <option value="index_ro.html">Română (Romanian)</option>
+            <option value="index_el.html">Ελληνικά (Greek)</option>
+            <option value="index_da.html">Dansk (Danish)</option>
+            <option value="index_nb.html">Norsk bokmål (Norwegian)</option>
+            <option value="index_fi.html">Suomi (Finnish)</option>
+            <option value="index_sk.html">Slovenčina (Slovak)</option>
+            <option value="index_hr.html">Hrvatski (Croatian)</option>
+            <option value="index_bg.html">Български (Bulgarian)</option>
+            <option value="index_uk.html">Українська (Ukrainian)</option>
+            <option value="index_sl.html">Slovenščina (Slovenian)</option>
+            <option value="index_lt.html">Lietuvių (Lithuanian)</option>
+            <option value="index_lv.html">Latviešu (Latvian)</option>
+            <option value="index_et.html">Eesti (Estonian)</option>
+            <option value="index_is.html">Íslenska (Icelandic)</option>
+            <option value="index_tr.html">Türkçe (Turkish)</option>
+            <option value="index_bn.html" selected>বাংলা (Bengali)</option>
+            <option value="index_ta.html">தமிழ் (Tamil)</option>
+            <option value="index_ar.html">العربية (Arabic)</option>
+            <option value="index_he.html">עברית (Hebrew)</option>
+        </select>
+    </div>
+
+    <div class="nav">
+        <a href="index_bn.html">হোম</a>
+        <a href="privacy_bn.html">গোপনীয়তা নীতি</a>
+        <a href="support_bn.html">সহায়তা</a>
+    </div>
+
+    <header>
+        <img src="icon/MihirakiPDFUtility-icon-512.png" alt="Mihiraki: PDF Utility আইকন" style="max-width: 100px; height: auto;">
+        <h1 style="text-align: center;">Mihiraki: PDF Utility</h1>
+        <p class="tagline">সহজ ও কার্যকর PDF টুল দিয়ে কাজ, পড়াশোনা, জমা দেওয়ার নথি ও মাঙ্গা সাজান, একত্রিত করুন, বিভাজন করুন ও সম্পাদনা করুন।</p>
+        <p style="text-align: center; margin-top: 1rem;"><a href="https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.20-sideload-test.1" style="display: inline-block; background-color: #007074; color: #fff; padding: 0.65rem 1.25rem; border-radius: 8px; text-decoration: none; font-weight: bold;">পরীক্ষামূলক Sideload APK (GitHub)</a></p>
+    </header>
+
+    <section id="about">
+        <h2 style="text-align: center;">অ্যাপ সম্পর্কে</h2>
+        <div class="content-area">
+            <p>Mihiraki PDF Utility হলো পাঠক ও নথি পরিচালনাকারীদের জন্য তৈরি একটি বহুমুখী টুল। স্ক্যান করা বই সাজানো হোক, একাধিক নথি একত্রিত করা হোক বা পৃষ্ঠা পুনর্বিন্যাস করা হোক—এর সহজ ইন্টারফেস আপনার Android ডিভাইসে দ্রুত ও স্বাচ্ছন্দ্যে কাজ করতে সাহায্য করে।</p>
+            <p>
+                <img src="images/feature-graphic-en.png" alt="প্রধান সুবিধাসমূহের বিবরণ" style="width: 80%; margin-top: 20px; border-radius: 10px;">
+            </p>
+        </div>
+    </section>
+
+    <section id="features">
+        <h2 style="text-align: center;">প্রধান সুবিধাসমূহ</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>স্প্রেড (Mihiraki) ভিউ</h3>
+                <p>দুইটি পৃষ্ঠা পাশাপাশি দেখুন। মাঙ্গা ও জাপানি বইয়ের জন্য বাম-থেকে-ডান (LTR) এবং ডান-থেকে-বাম (RTL) উভয় পড়ার দিক সমর্থন করে।</p>
+                <img src="screenshots/smartphone/en_phone_02_spread_landscape.png" alt="স্প্রেড ভিউ উদাহরণ (স্মার্টফোন)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>স্মার্ট পৃষ্ঠা বিভাজন</h3>
+                <p>দুই-পৃষ্ঠার স্প্রেড সহজেই একক পৃষ্ঠায় বিভক্ত করুন। উল্লম্ব (বাম/ডান) এবং অনুভূমিক (উপর/নিচ) উভয় বিভাজন সমর্থন করে।</p>
+                <img src="screenshots/tablet_10/en_tablet10_01_page_grid_landscape.png" alt="পৃষ্ঠা বিভাজনের উদাহরণ (ট্যাবলেট)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>টেনে পুনর্বিন্যাস</h3>
+                <p>থাম্বনেইল টেনে এনে সহজেই আপনার PDF সাজান। একসাথে একটি বা একাধিক পৃষ্ঠা সরান।</p>
+                <img src="screenshots/smartphone/en_phone_03_page_edit_portrait.png" alt="পৃষ্ঠা পুনর্বিন্যাসের উদাহরণ (স্মার্টফোন)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>PDF একত্রিত ও যুক্তকরণ</h3>
+                <p>একাধিক PDF ফাইল একটি নথিতে একত্রিত করুন, ফাঁকা পৃষ্ঠা যুক্ত করুন এবং নির্বাচিত পৃষ্ঠাগুলো সহজেই ঘোরান।</p>
+                <img src="screenshots/tablet_7/en_tablet7_05_insert_pdf_landscape.png" alt="PDF একত্রিত করার উদাহরণ (ট্যাবলেট)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>ডায়াগনস্টিকস ও লগ</h3>
+                <p>অ্যাপের ভেতরেই ডায়াগনস্টিকস ও বেঞ্চমার্ক পরীক্ষা চালান এবং গোপনীয়তা-সুরক্ষিত স্থানীয় অডিট লগ দেখুন (২৪ ঘণ্টা সংরক্ষণ, অফলাইন প্রক্রিয়াকরণ, কোনো স্বয়ংক্রিয় বাহ্যিক প্রেরণ নয়)।</p>
+            </div>
+            <div class="feature-card">
+                <h3>অ্যাডাপ্টিভ মেনু ও কাস্টমাইজেশন</h3>
+                <p>স্বয়ংক্রিয় লেআউট পরিবর্তন: ৮৪০ dp বা তার বেশি প্রশস্ত স্ক্রিনে অনুভূমিক মেনু বার, ছোট স্ক্রিনে বটম শিট মেনু এবং বিকল্পসমূহ থেকে কাস্টমাইজযোগ্য টুলবার বোতাম।</p>
+            </div>
+            <div class="feature-card">
+                <h3>ইন্টারঅ্যাক্টিভ টিউটোরিয়াল</h3>
+                <p>নতুন ব্যবহারকারীদের জন্য ধাপে ধাপে গাইড—"আবার দেখাবেন না" বিকল্প, তাৎক্ষণিক নমুনা PDF পরীক্ষা এবং সাহায্য থেকে যেকোনো সময় পুনরায় দেখার সুবিধাসহ।</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="device-showcase">
+        <h2 style="text-align: center;">প্রতিটি ডিভাইসের জন্য অপ্টিমাইজড</h2>
+        <p style="text-align: center;">স্মার্টফোন, ট্যাবলেট এবং ChromeOS-এর মতো ডেস্কটপ পরিবেশে মসৃণ অভিজ্ঞতার জন্য তৈরি।</p>
+        <div style="text-align: center; margin-top: 30px;">
+            <img src="screenshots/smartphone/en_phone_06_properties_portrait.png" alt="স্মার্টফোনে ব্যবহারের উদাহরণ" style="width: 30%; margin: 10px;">
+            <img src="screenshots/tablet_10/en_tablet10_06_properties_landscape.png" alt="ট্যাবলেটে ব্যবহারের উদাহরণ" style="width: 30%; margin: 10px;">
+            <img src="screenshots/chromebook/en_desktop_06_properties_landscape.png" alt="Chromebook-এ ব্যবহারের উদাহরণ" style="width: 30%; margin: 10px;">
+        </div>
+    </section>
+
+    <section id="sample-pdfs">
+        <h2 style="text-align: center;">নমুনা PDF</h2>
+        <div class="content-area" style="max-width: 800px; margin: 0 auto; text-align: left;">
+            <p style="text-align: center;">অ্যাপটি পরীক্ষা করতে নমুনা মাঙ্গা PDF ডাউনলোড করুন:</p>
+            <p>১৪টি ভাষায় (১৭টি আঞ্চলিক সংস্করণ) প্রতি ভাষায় ৩টি করে অধ্যায়সহ মোট ৫১টি ফাইল উপলব্ধ। ডাউনলোড করা ফাইলগুলো আকার এবং SHA-256 চেকসাম দিয়ে যাচাই করা হয় এবং পূর্বের ফাইলগুলো সংরক্ষিত থাকে।</p>
+            <p class="sample-hub"><a href="https://tyamada.github.io/manga-prompt-kit/samples/en/">নমুনা PDF ডাউনলোড</a></p>
+            <div style="margin-top: 20px; font-size: 0.9em; line-height: 1.6; border-top: 1px solid #ddd; padding-top: 15px;">
+                <p><strong>"The Try-It Club" অধ্যায় ১–৩</strong><br>
+                © 2026 Komairo Hiyori</p>
+                <p>এই কাজের যে অংশগুলোর কপিরাইট প্রকাশকের অধীনে রয়েছে তা <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> লাইসেন্সের আওতায় প্রদান করা হয়েছে।</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="video-guides">
+        <h2>ভিডিও গাইড</h2>
+        <p>ভিডিও গাইডগুলো ইংরেজি ভাষায় এবং YouTube-এ খোলে।</p>
+        <ul>
+            <li><a href="https://www.youtube.com/playlist?list=PLa-QGEwHSDRo">টিউটোরিয়াল প্লেলিস্ট (৫টি ভিডিও)</a></li>
+        </ul>
+    </section>
+
+    <footer style="text-align: center; margin-top: 50px; padding: 20px; border-top: 1px solid #ccc;">
+        <p>&copy; 2026 Takuma Yamada. Built with Jetpack Compose.</p>
+    </footer>
+</body>
+</html>

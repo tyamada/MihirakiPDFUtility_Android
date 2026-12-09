@@ -1,0 +1,39 @@
+【Heiti forrits】
+Mihiraki: PDF Utility
+
+【Stutt lýsing】 (Hámark 80 stafir)
+Sameinaðu, skiptu, snúðu og raðaðu PDF-skjölum fyrir vinnu, nám og dagleg not.
+
+【Ítarleg lýsing】 (Hámark 4000 stafir)
+Mihiraki PDF Utility er öflugt verkfæri hannað til að hjálpa þér að skipuleggja, sameina, skipta og breyta PDF-skrám á auðveldan hátt í Android-tækinu þínu. Það hentar frábærlega fyrir vinnu, nám, skilagögn, svo og opnur, manga og skannaðar bækur.
+
+【Helstu eiginleikar】
+■ Opnusýn (Mihiraki)
+Skoðaðu tvær síður hlið við hlið. Styður fullkomlega lestrarátt frá hægri til vinstri (RTL) fyrir japanskar bækur og manga.
+
+■ Háþróuð síðuskipting
+Skiptu opnum í stakar síður. Styður bæði lóðrétta (Vinstri/Hægri) og lárétta (Efst/Neðst) skiptistefnu.
+
+■ Þægileg endurröðun
+Skipuleggðu PDF-skjalið með því einfaldlega að draga smámyndir. Sameinaðu margar skrár, settu inn auðar síður og snúðu eða eyddu síðum með auðveldum hætti.
+
+■ Skerðing spássía
+Fjarlægðu óþarfa spássíur af skönnuðum skjölum með því að tilgreina hlutfall fyrir hverja hlið.
+
+■ Öryggi & lýsigögn
+Stuðningur við PDF-skrár varðar með lykilorði. Breyttu eiginleikum skjals eins og titli, höfundi, efni og lykilorðum.
+
+■ Greining & aðgerðaskrár
+Keyrðu hraðar greiningarprófanir í forritinu og skoðaðu staðbundnar aðgerðaskrár (24 klukkustunda varðveisla, persónuvernd án útsendingar, hægt að deila).
+
+■ Tilbúið fyrir borðtölvu (ChromeOS)
+Fínstillt fyrir stóra skjái og Chromebook með flýtilyklum og hægrismellsvalmyndum.
+
+■ Forskoðun á öllum skjánum
+Skoðaðu síður í hárri upplausn með mjúkri klípuaðdráttaraðgerð og strjukun.
+
+■ Fjöltyngdur stuðningur
+Styður 14 tungumál, þar á meðal ensku, íslensku, japönsku, kóresku, kínversku, þýsku, frönsku, spænsku, portúgölsku, ítölsku og fleiri.
+
+■ Persónuvernd í fyrirrúmi
+Öll PDF-vinnsla fer fram staðbundið á tækinu þínu. Skrárnar þínar eru aldrei hlaðnar upp á ytri netþjóna.

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">Seçili sayfa (%1$d) silinsin mi?</item>
+    <item quantity="other">Seçili sayfalar (%1$d) silinsin mi?</item>
+  </plurals>
+</resources>

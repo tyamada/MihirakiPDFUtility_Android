@@ -1,0 +1,39 @@
+【Programėlės pavadinimas】
+Mihiraki: PDF Utility
+
+【Trumpas aprašymas】 (Maks. 80 simbolių)
+Sujunkite, padalinkite, pasukite ir tvarkykite PDF darbui ir mokslui.
+
+【Išsamus aprašymas】 (Maks. 4000 simbolių)
+„Mihiraki PDF Utility“ yra galingas įrankis, sukurtas lengvai tvarkyti, sujungti, padalinti ir redaguoti PDF failus jūsų „Android“ įrenginyje. Puikiai tinka darbui, studijoms, pateikiamiems dokumentams, taip pat dviejų puslapių atvartams, mangai ir nuskaitytoms knygoms.
+
+【Pagrindinės funkcijos】
+■ Atvarto rodinys (Mihiraki)
+Peržiūrėkite du puslapius greta. Visiškai palaiko skaitymo kryptį iš dešinės į kairę (RTL) japoniškoms knygoms ir mangai.
+
+■ Pažangus padalijimas
+Padalinkite dviejų puslapių atvartus į atskirus puslapius. Palaikomas tiek vertikalus (Kairė / Dešinė), tiek horizontalus (Viršus / Apačia) padalijimas.
+
+■ Intuityvus tvarkos keitimas
+Tvarkykite PDF paprasčiausiai vilkdami miniatiūras. Lengvai sujunkite kelis failus, įterpkite tuščius puslapius, pasukite arba ištrinkite puslapius.
+
+■ Paraščių apkirpimas
+Pašalinkite nereikalingas paraštes iš nuskaitytų dokumentų nurodydami procentinę dalį kiekvienai pusei.
+
+■ Sauga ir metaduomenys
+Slaptažodžiu apsaugotų PDF failų palaikymas. Redaguokite dokumento ypatybes, tokias kaip Pavadinimas, Autorius, Tema ir Raktiniai žodžiai.
+
+■ Diagnostika ir audito žurnalai
+Vykdykite greitus diagnostikos testus programėlėje ir peržiūrėkite vietinius audito žurnalus (saugomi 24 val., saugo privatumą be išorinio perdavimo, galima bendrinti).
+
+■ Paruošta darbalaukiui („ChromeOS“)
+Optimizuota dideliems ekranams ir „Chromebook“ kompiuteriams su spartiniais klavišais ir dešiniojo pelės klavišo meniu.
+
+■ Peržiūra per visą ekraną
+Apžiūrėkite puslapius didele raiška su sklandžiu priartinimu dviem pirštais ir naršymu braukiant.
+
+■ Daugiakalbis palaikymas
+Palaiko 14 kalbų, įskaitant anglų, lietuvių, japonų, korėjiečių, kinų, vokiečių, prancūzų, ispanų, portugalų, italų ir kitas kalbas.
+
+■ Dėmesys privatumui
+Visas PDF apdorojimas vyksta vietoje jūsų įrenginyje. Jūsų failai niekada neįkeliami į jokius išorinius serverius.

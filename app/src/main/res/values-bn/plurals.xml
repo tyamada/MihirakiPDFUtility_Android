@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">নির্বাচিত পৃষ্ঠাটি (%1$d) মুছে ফেলবেন?</item>
+    <item quantity="other">নির্বাচিত পৃষ্ঠাগুলো (%1$d) মুছে ফেলবেন?</item>
+  </plurals>
+</resources>

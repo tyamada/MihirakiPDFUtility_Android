@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">தேர்ந்தெடுக்கப்பட்ட பக்கத்தை (%1$d) நீக்கவா?</item>
+    <item quantity="other">தேர்ந்தெடுக்கப்பட்ட பக்கங்களை (%1$d) நீக்கவா?</item>
+  </plurals>
+</resources>

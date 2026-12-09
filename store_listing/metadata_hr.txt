@@ -1,0 +1,39 @@
+【Naziv aplikacije】
+Mihiraki: PDF Utility
+
+【Kratki opis】 (Maks. 80 znakova)
+Spajajte, dijelite, rotirajte i uređujte PDF-ove za posao, učenje i mangu.
+
+【Puni opis】 (Maks. 4000 znakova)
+Mihiraki PDF Utility snažan je alat osmišljen za jednostavno organiziranje, spajanje, dijeljenje i uređivanje PDF datoteka na vašem Android uređaju. Idealan je za posao, studij, dokumente za predaju, kao i za dvostruke stranice, mangu i skenirane knjige.
+
+【Ključne značajke】
+■ Prikaz dvostruke stranice (Mihiraki)
+Pregledavajte dvije stranice jednu uz drugu. U potpunosti podržava smjer čitanja zdesna nalijevo (RTL) za japanske knjige i mangu.
+
+■ Napredno dijeljenje
+Podijelite dvostruke stranice u pojedinačne. Podržava i okomito (lijevo/desno) i vodoravno (gore/dolje) dijeljenje.
+
+■ Intuitivno preslagivanje
+Organizirajte svoj PDF jednostavnim povlačenjem minijatura. Spajajte više datoteka, umetnite prazne stranice te s lakoćom rotirajte ili brišite stranice.
+
+■ Obrezivanje margina
+Uklonite nepotrebne margine sa skeniranih dokumenata zadavanjem postotka za svaku stranu.
+
+■ Sigurnost i metapodaci
+Podrška za PDF datoteke zaštićene lozinkom. Uređujte svojstva dokumenta kao što su Naslov, Autor, Podnaslov i Ključne riječi.
+
+■ Dijagnostika i zapisi nadzora
+Pokrenite brze dijagnostičke testove u aplikaciji i pregledajte lokalne zapise nadzora (čuvanje 24 sata, zaštita privatnosti bez vanjskog prijenosa, mogućnost dijeljenja).
+
+■ Spremno za stolna računala (ChromeOS)
+Optimizirano za velike zaslone i Chromebookove uz tipkovničke prečace i kontekstni izbornik desnim klikom.
+
+■ Pretpregled preko cijelog zaslona
+Pregledajte stranice u visokoj razlučivosti uz glatko zumiranje prstima i navigaciju povlačenjem.
+
+■ Višejezična podrška
+Podržava 14 jezika, uključujući hrvatski, engleski, japanski, korejski, kineski, njemački, francuski, španjolski, portugalski, talijanski i druge.
+
+■ Privatnost na prvom mjestu
+Sva obrada PDF datoteka odvija se lokalno na vašem uređaju. Vaše se datoteke nikada ne prenose na vanjske poslužitelje.
