@@ -1,0 +1,39 @@
+【Uygulama Adı】
+Mihiraki: PDF Utility
+
+【Kısa Açıklama】 (En fazla 80 karakter)
+İş, eğitim ve belgeler için PDF birleştirin, bölün, döndürün ve düzenleyin.
+
+【Tam Açıklama】 (En fazla 4000 karakter)
+Mihiraki PDF Utility, Android cihazınızda PDF dosyalarını zahmetsizce düzenlemeniz, birleştirmeniz, bölmeniz ve yönetmeniz için tasarlanmış güçlü bir araçtır. İş, eğitim ve teslim belgelerinin yanı sıra çift sayfalı dokümanlar, manga ve taranmış kitaplar için idealdir.
+
+【Temel Özellikler】
+■ Çift Sayfa (Mihiraki) Görünümü
+İki sayfayı yan yana görüntüleyin. Japonca kitaplar ve mangalar için Sağdan Sola (RTL) okuma yönünü tam olarak destekler.
+
+■ Gelişmiş Sayfa Bölme
+Çift sayfaları tek tek sayfalara ayırın. Hem Dikey (Sol/Sağ) hem de Yatay (Üst/Alt) bölme yönlerini destekler.
+
+■ Sezgisel Yeniden Sıralama
+Küçük resimleri sürükleyerek PDF dosyanızı kolayca düzenleyin. Birden fazla dosyayı birleştirin, boş sayfalar ekleyin ve sayfaları zahmetsizce döndürün veya silin.
+
+■ Kenar Boşluğu Kırpma
+Her kenar için yüzde belirleyerek taranmış belgelerdeki gereksiz kenar boşluklarını temizleyin.
+
+■ Güvenlik ve Meta Veriler
+Parola korumalı PDF’leri destekler. Başlık, Yazar, Konu ve Anahtar Kelimeler gibi belge özelliklerini düzenleyin.
+
+■ Tanılama ve Denetim Günlükleri
+Uygulama içi hızlı tanılama testleri çalıştırın ve yerel denetim günlüklerini inceleyin (24 saat saklama, harici iletim olmadan gizlilik korumalı, paylaşılabilir).
+
+■ Masaüstüne Hazır (ChromeOS)
+Klavye kısayolları ve sağ tıklama menüleriyle büyük ekranlar ve Chromebook’lar için optimize edilmiştir.
+
+■ Tam Ekran Önizleme
+Akıcı yakınlaştırma ve kaydırma hareketleriyle sayfaları yüksek çözünürlükte inceleyin.
+
+■ Çoklu Dil Desteği
+Türkçe, İngilizce, Japonca, Korece, Çince, Almanca, Fransızca, İspanyolca, Portekizce, İtalyanca ve daha fazlası dahil olmak üzere 14 dili destekler.
+
+■ Gizlilik Odaklı
+Tüm PDF işlemleri cihazınızda yerel olarak gerçekleştirilir. Dosyalarınız asla harici sunuculara yüklenmez.

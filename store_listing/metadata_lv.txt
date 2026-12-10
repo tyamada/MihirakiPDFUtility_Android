@@ -1,0 +1,39 @@
+【Lietotnes nosaukums】
+Mihiraki: PDF Utility
+
+【Īss apraksts】 (Maks. 80 rakstzīmes)
+Apvienojiet, sadaliet, pagrieziet un kārtojiet PDF darbam un mācībām.
+
+【Pilns apraksts】 (Maks. 4000 rakstzīmes)
+Mihiraki PDF Utility ir jaudīgs rīks, kas izstrādāts, lai Android ierīcē ērti kārtotu, apvienotu, sadalītu un rediģētu PDF failus. Tas ir ideāli piemērots darbam, mācībām, iesniedzamajiem dokumentiem, kā arī atvērumiem, mangai un skenētām grāmatām.
+
+【Galvenās funkcijas】
+■ Atvēruma skats (Mihiraki)
+Skatiet divas lapas blakus. Pilnībā atbalsta lasīšanas virzienu no labās uz kreiso (RTL) japāņu grāmatām un mangai.
+
+■ Uzlabota sadalīšana
+Sadaliet atvērumus atsevišķās lapās. Atbalsta gan vertikālo (pa kreisi/pa labi), gan horizontālo (augša/apakša) sadalīšanas virzienu.
+
+■ Intuitīva pārkārtošana
+Kārtojiet savu PDF, vienkārši velkot sīktēlus. Apvienojiet vairākus failus, ievietojiet tukšas lapas un ērti pagrieziet vai dzēsiet lapas.
+
+■ Piemaļu apgriešana
+Noņemiet liekās piemales no skenētiem dokumentiem, norādot procentus katrai malai.
+
+■ Drošība un metadati
+Atbalsts ar paroli aizsargātiem PDF failiem. Rediģējiet dokumenta rekvizītus, piemēram, nosaukumu, autoru, tēmu un atslēgvārdus.
+
+■ Diagnostika un audita žurnāli
+Palaidiet ātrus diagnostikas testus lietotnē un pārskatiet vietējos audita žurnālus (24 stundu glabāšana, privātuma aizsardzība bez ārējas pārsūtīšanas, iespēja kopīgot).
+
+■ Gatava datoram (ChromeOS)
+Optimizēta lieliem ekrāniem un Chromebook datoriem ar tastatūras īsinājumtaustiņiem un peles konteksta izvēlnēm.
+
+■ Pilnekrāna priekšskatījums
+Apskatiet lapas augstā izšķirtspējā ar vienmērīgu tālummaiņu un pārvilkšanas navigāciju.
+
+■ Vairāku valodu atbalsts
+Atbalsta 14 valodas, tostarp angļu, latviešu, japāņu, korejiešu, ķīniešu, vācu, franču, spāņu, portugāļu, itāļu un citas.
+
+■ Orientēta uz privātumu
+Visa PDF apstrāde notiek lokāli jūsu ierīcē. Jūsu faili nekad netiek augšupielādēti ārējos serveros.

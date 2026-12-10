@@ -1,0 +1,39 @@
+【Rakenduse nimi】
+Mihiraki: PDF Utility
+
+【Lühikirjeldus】 (Kuni 80 tähemärki)
+Ühenda, poolita, pööra ja järjesta PDF-e tööks, õppimiseks ja dokumentideks.
+
+【Täielik kirjeldus】 (Kuni 4000 tähemärki)
+Mihiraki PDF Utility on võimas tööriist, mis aitab sul oma Android-seadmes PDF-faile vaevata korrastada, ühendada, poolitada ja redigeerida. See sobib suurepäraselt tööks, õppimiseks, esitatavateks dokumentideks ning ka paariskülgedeks, mangaks ja skannitud raamatuteks.
+
+【Peamised funktsioonid】
+■ Paariskülje vaade (Mihiraki)
+Vaata kahte lehte kõrvuti. Toetab täielikult paremalt vasakule (RTL) lugemissuunda Jaapani raamatute ja manga jaoks.
+
+■ Täiustatud poolitamine
+Poolita paarisküljed üksikuteks lehtedeks. Toetab nii vertikaalset (vasak/parem) kui ka horisontaalset (ülemine/alumine) poolitamissuunda.
+
+■ Intuitiivne ümberjärjestamine
+Korrasta oma PDF lihtsalt pisipilte lohistades. Ühenda mitu faili, lisa tühje lehti ning pööra või kustuta lehti hõlpsalt.
+
+■ Veeriste kärpimine
+Eemalda skannitud dokumentidelt liigsed veerised, määrates igale küljele soovitud protsendi.
+
+■ Turvalisus ja metaandmed
+Parooliga kaitstud PDF-ide tugi. Muuda dokumendi omadusi, nagu pealkiri, autor, teema ja märksõnad.
+
+■ Diagnostika ja auditilogid
+Käivita kiired rakendusesisesed diagnostikatestid ja vaata kohalikke auditilogisid (24-tunnine säilitus, privaatsuskaitse ilma välise edastuseta, jagatavad).
+
+■ Valmis lauaarvutiks (ChromeOS)
+Optimeeritud suurtele ekraanidele ja Chromebookidele koos kiirklahvide ja hiire kontekstimenüüdega.
+
+■ Täisekraani eelvaade
+Vaata lehti kõrges eraldusvõimes sujuva näpistussuumi ja libistamisega navigeerimisega.
+
+■ Mitmekeelne tugi
+Toetab 14 keelt, sealhulgas inglise, eesti, jaapani, korea, hiina, saksa, prantsuse, hispaania, portugali, itaalia ja muid keeli.
+
+■ Privaatsusele keskendunud
+Kogu PDF-ide töötlemine toimub kohalikult sinu seadmes. Sinu faile ei laadita kunagi üles ühelegi välisele serverile.

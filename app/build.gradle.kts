@@ -14,8 +14,8 @@ android {
         applicationId = "com.takumayamada22.pdfutility"
         minSdk = 26
         targetSdk = 36
-        versionCode = 36
-        versionName = "1.2.20"
+        versionCode = 37
+        versionName = "1.2.21"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -174,11 +174,14 @@ tasks.register("preBundleDocumentationCheck") {
         // Verify localized string files exist for all 14 locales and check translation completeness
         val resDir = File(rootDir, "app/src/main/res")
         val requiredLocales = listOf(
-            "values", "values-cs", "values-da", "values-de", "values-el",
-            "values-es", "values-fi", "values-fr", "values-hi", "values-hu",
-            "values-in", "values-it", "values-ja", "values-ko", "values-ms",
-            "values-nb", "values-ne", "values-nl", "values-pl", "values-pt",
-            "values-ro", "values-sv", "values-th", "values-tl", "values-vi",
+            "values", "values-ar", "values-bg", "values-bn", "values-cs",
+            "values-da", "values-de", "values-el", "values-es", "values-et",
+            "values-fi", "values-fr", "values-hi", "values-hr", "values-hu",
+            "values-in", "values-is", "values-it", "values-iw", "values-ja",
+            "values-ko", "values-lt", "values-lv", "values-ms", "values-nb",
+            "values-ne", "values-nl", "values-pl", "values-pt", "values-ro",
+            "values-sk", "values-sl", "values-sv", "values-ta", "values-th",
+            "values-tl", "values-tr", "values-uk", "values-vi",
             "values-zh-rCN", "values-zh-rHK", "values-zh-rTW"
         )
         val missingLocales = requiredLocales.filter { locale ->

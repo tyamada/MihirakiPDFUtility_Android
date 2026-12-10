@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="zero">Dzēst atlasītās lapas (%1$d)?</item>
+    <item quantity="one">Dzēst atlasīto lapu (%1$d)?</item>
+    <item quantity="other">Dzēst atlasītās lapas (%1$d)?</item>
+  </plurals>
+</resources>

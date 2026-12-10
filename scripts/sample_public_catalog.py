@@ -86,6 +86,13 @@ LABELS = {
     "hu": "Minta PDF-ek letöltése", "ro": "Descarcă PDF-uri de exemplu",
     "el": "Λήψη δειγμάτων PDF", "da": "Download eksempel-PDF’er",
     "nb": "Last ned eksempel-PDF-er", "fi": "Lataa esimerkki-PDF-tiedostot",
+    "sk": "Stiahnutie ukážkových PDF", "hr": "Preuzimanje oglednih PDF-ova",
+    "bg": "Изтегляне на примерни PDF файлове", "uk": "Завантаження зразків PDF",
+    "sl": "Prenos vzorčnih PDF-jev", "lt": "PDF pavyzdžių atsisiuntimas",
+    "lv": "PDF paraugu lejupielāde", "et": "Näidis-PDF-ide allalaadimine",
+    "is": "Sækja sýnishorn af PDF", "tr": "Örnek PDF indirmeleri",
+    "bn": "নমুনা PDF ডাউনলোড", "ta": "மாதிரி PDF பதிவிறக்கங்கள்",
+    "ar": "تنزيل ملفات PDF التجريبية", "he": "הורדת קובצי PDF לדוגמה",
 }
 
 
@@ -105,7 +112,7 @@ def page_locale(path):
 
 def hub_url(path):
     language, anchor = page_locale(path)
-    return HUB + ("en" if language in ("ms", "th", "pl", "hi", "nl", "sv", "cs", "hu", "ro", "el", "da", "nb", "fi") else language) + "/" + ("#" + anchor if anchor else "")
+    return HUB + ("en" if language in ("ms", "th", "pl", "hi", "nl", "sv", "cs", "hu", "ro", "el", "da", "nb", "fi", "sk", "hr", "bg", "uk", "sl", "lt", "lv", "et", "is", "tr", "bn", "ta", "ar", "he") else language) + "/" + ("#" + anchor if anchor else "")
 
 
 def guide(path):
