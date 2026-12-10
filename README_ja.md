@@ -19,14 +19,14 @@ Android向けの強力で直感的なPDFユーティリティアプリです。�
 
 ## サイドロード試験公開 APK（Pre-release）
 
-Google Play を利用できない環境や直接 APK インストールを試したい方向けに、[GitHub Releases（`v1.2.20-sideload-test.1`）](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.20-sideload-test.1) でサイドロード用 APK と `SHA256SUMS`・署名証明書フィンガープリントを試験公開しています。
+Google Play を利用できない環境や直接 APK インストールを試したい方向けに、[GitHub Releases（`v1.2.21-sideload-test.1`）](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.21-sideload-test.1) でサイドロード用 APK と `SHA256SUMS`・署名証明書フィンガープリントを試験公開しています。
 
 - Google Play 版とは別のパッケージ ID（`com.takumayamada22.pdfutility.sideload`）を使用しているため、Play 版と共存できます。
 - PDF 編集機能および無料こよみバッジはすべて同様に利用できます（任意の Play 応援購入・Play アプリ内更新は無効）。
 
 ## 最新リリース
 
-版情報：<!-- current-app-version:start -->1.2.20 (36)<!-- current-app-version:end -->。1.2.20ではギリシャ語（`el`）・デンマーク語（`da`）・ノルウェー語ブークモール（`nb`）・フィンランド語（`fi`）の4言語UI・公開ページ・ストア掲載情報に対応しました（全26言語・28ロケールUI／29ストア掲載言語）。製品版 1.2.20（36）・全29言語のストア掲載情報（スマホ・7インチ／10インチタブレット用スクリーンショット完備）・83か国・地域での配信が Google Play で公開済みです（2026年12月10日公開）。
+版情報：<!-- current-app-version:start -->1.2.21 (37)<!-- current-app-version:end -->。1.2.21ではスロバキア語（`sk`）・クロアチア語（`hr`）・ブルガリア語（`bg`）・ウクライナ語（`uk`）・スロベニア語（`sl`）・リトアニア語（`lt`）・ラトビア語（`lv`）・エストニア語（`et`）・アイスランド語（`is`）・トルコ語（`tr`）・ベンガル語（`bn`）・タミル語（`ta`）・アラビア語（`ar`・RTL）・ヘブライ語（`iw`/`he`・RTL）の14言語UI・公開ページ・ストア掲載情報に対応しました（全40言語・42ロケールUI／43ストア掲載言語）。製品版 1.2.20（36）・29言語のストア掲載情報は83か国・地域で公開済み（2026年12月10日公開）で、製品版 1.2.21（37）および追加14言語のストア掲載情報（スマホ・7インチ／10インチタブレット用スクリーンショット完備）は現在 Google Play 審査中です。
 
 同梱サンプル漫画は14言語・17言語地域区分×第1〜3話です。最新版オンライン一覧には日本語の第4話も含まれます（2026年11月28日時点で52冊）。追加作品はJSONの各項目の取得URLから読み込みます。地域名は原語と英語名を併記し、英語名順に表示します。第1話順／最新話順の選択は再起動後も保持します。
 
