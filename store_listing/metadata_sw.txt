@@ -1,0 +1,39 @@
+【Jina la Programu】
+Mihiraki: PDF Utility
+
+【Maelezo mafupi】 (Upeo wa herufi 80)
+Unganisha, gawa, zungusha na panga PDF kwa kazi, masomo na manga.
+
+【Maelezo kamili】 (Upeo wa herufi 4000)
+Mihiraki PDF Utility ni zana yenye nguvu iliyobuniwa kukusaidia kupanga, kuunganisha, kugawa, na kuhariri faili za PDF kwa urahisi kwenye kifaa chako cha Android. Inafaa sana kwa kazi, masomo, nyaraka za kuwasilisha, pamoja na mwonekano wa kurasa mbili, manga, na vitabu vilivyoskaniwa.
+
+【Vipengele Vikuu】
+■ Mwonekano wa Kurasa Mbili (Mihiraki)
+Tazama kurasa mbili upande kwa upande. Inatumia kikamilifu mwelekeo wa kusoma kutoka kulia kwenda kushoto (RTL) kwa vitabu vya Kijapani na manga.
+
+■ Mgawanyo wa Kina
+Gawa kurasa mbili zilizounganishwa kuwa kurasa moja moja. Inatumia mgawanyo wa wima (Kushoto/Kulia) na wa mlalo (Juu/Chini).
+
+■ Kupanga Upya kwa Urahisi
+Panga PDF yako kwa kuburuta vijipicha tu. Unganisha faili nyingi, chomeka kurasa tupu, na zungusha au futa kurasa kwa urahisi.
+
+■ Kupunguza Pambizo
+Ondoa pambizo zisizohitajika kutoka kwenye nyaraka zilizoskaniwa kwa kubainisha asilimia kwa kila upande.
+
+■ Usalama & Metadata
+Usaidizi wa faili za PDF zilizolindwa kwa nenosiri. Hariri sifa za hati kama Kichwa, Mwandishi, Mada, na Maneno Muhimu.
+
+■ Uchunguzi & Kumbukumbu za Ukaguzi
+Endesha majaribio ya haraka ya uchunguzi ndani ya programu na ukague kumbukumbu za ndani (uhifadhi wa saa 24, ulinzi wa faragha bila utumaji wa nje, na uwezo wa kushiriki).
+
+■ Tayari kwa Kompyuta ya Mezani (ChromeOS)
+Imeboreshwa kwa skrini kubwa na Chromebook ikiwa na mikato ya kibodi na menyu ya kubofya kulia.
+
+■ Hakikisho la Skrini Kamili
+Kagua kurasa katika ubora wa juu ukiwa na kukuza laini kwa vidole na kutelezesha kati ya kurasa.
+
+■ Usaidizi wa Lugha Nyingi
+Inatumia lugha nyingi ikiwemo Kiswahili, Kiingereza, Kijapani, Kikorea, Kichina, Kijerumani, Kifaransa, Kihispania, Kireno, Kiitaliano, na nyinginezo.
+
+■ Inayozingatia Faragha
+Uchakataji wote wa PDF unafanyika ndani ya kifaa chako. Faili zako hazipakiwi kamwe kwenye seva zozote za nje.

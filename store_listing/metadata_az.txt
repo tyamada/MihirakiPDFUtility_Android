@@ -1,0 +1,39 @@
+【Tətbiq adı】
+Mihiraki: PDF Utility
+
+【Qısa təsvir】 (Maks. 80 simvol)
+İş, təhsil və sənədlər üçün PDF birləşdirin, bölün, çevirin və sıralayın.
+
+【Tam təsvir】 (Maks. 4000 simvol)
+Mihiraki PDF Utility Android cihazınızda PDF fayllarını asanlıqla nizamlamaq, birləşdirmək, bölmək və redaktə etmək üçün hazırlanmış güclü alətdir. İş, təhsil, təqdim edilən sənədlər, eləcə də qoşa səhifələr, manqa və skan edilmiş kitablar üçün idealdır.
+
+【Əsas funksiyalar】
+■ Qoşa səhifə görünüşü (Mihiraki)
+İki səhifəni yan-yana baxın. Yapon kitabları və manqa üçün sağdan sola (RTL) oxuma istiqamətini tam dəstəkləyir.
+
+■ Təkmil səhifə bölməsi
+Qoşa səhifələri ayrı-ayrı səhifələrə bölün. Həm şaquli (Sol/Sağ), həm də üfüqi (Yuxarı/Aşağı) bölmə istiqamətlərini dəstəkləyir.
+
+■ İntuitiv yenidən sıralama
+Miniatürləri sadəcə sürüşdürməklə PDF faylınızı nizamlayın. Bir neçə faylı birləşdirin, boş səhifələr əlavə edin və səhifələri asanlıqla çevirin və ya silin.
+
+■ Kənarların kəsilməsi
+Hər tərəf üçün faiz göstərməklə skan edilmiş sənədlərdəki lazımsız kənarları kəsin.
+
+■ Təhlükəsizlik və metaməlumatlar
+Şifrə ilə qorunan PDF fayllarına dəstək. Başlıq, Müəllif, Mövzu və Açar sözlər kimi sənəd xüsusiyyətlərini redaktə edin.
+
+■ Diaqnostika və audit jurnalları
+Tətbiqdaxili sürətli diaqnostika testlərini icra edin və yerli audit jurnallarına baxın (24 saatlıq saxlama, xarici ötürmə olmadan məxfilik qoruması, paylaşma imkanı).
+
+■ Masaüstünə hazır (ChromeOS)
+Klaviatura qısayolları və siçanın kontekst menyuları ilə böyük ekranlar və Chromebook-lar üçün optimallaşdırılıb.
+
+■ Tam ekran ön baxış
+Rəvan böyütmə və sürüşdürmə ilə səhifələri yüksək keyfiyyətdə yoxlayın.
+
+■ Çoxdilli dəstək
+İngilis, Azərbaycan, yapon, koreya, çin, alman, fransız, ispan, portuqal, italyan və digər dillər daxil olmaqla 14 dili dəstəkləyir.
+
+■ Məxfilik yönümlü
+Bütün PDF emalı cihazınızda yerli olaraq aparılır. Fayllarınız heç vaxt xarici serverlərə yüklənmir.

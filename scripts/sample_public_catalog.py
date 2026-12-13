@@ -93,6 +93,11 @@ LABELS = {
     "is": "Sækja sýnishorn af PDF", "tr": "Örnek PDF indirmeleri",
     "bn": "নমুনা PDF ডাউনলোড", "ta": "மாதிரி PDF பதிவிறக்கங்கள்",
     "ar": "تنزيل ملفات PDF التجريبية", "he": "הורדת קובצי PDF לדוגמה",
+    "fa": "دانلود فایل‌های PDF نمونه", "ur": "نمونہ PDF فائلیں ڈاؤن لوڈ کریں",
+    "sw": "Pakua PDF za Mfano", "ka": "საცდელი PDF-ების ჩამოტვირთვა",
+    "kk": "Үлгі PDF файлдарын жүктеп алу", "az": "Nümunə PDF fayllarını endirin",
+    "sr": "Преузимање примера PDF датотека", "mk": "Преземање примероци PDF",
+    "sq": "Shkarko PDF-të shembull",
 }
 
 
@@ -112,7 +117,7 @@ def page_locale(path):
 
 def hub_url(path):
     language, anchor = page_locale(path)
-    return HUB + ("en" if language in ("ms", "th", "pl", "hi", "nl", "sv", "cs", "hu", "ro", "el", "da", "nb", "fi", "sk", "hr", "bg", "uk", "sl", "lt", "lv", "et", "is", "tr", "bn", "ta", "ar", "he") else language) + "/" + ("#" + anchor if anchor else "")
+    return HUB + ("en" if language in ("ms", "th", "pl", "hi", "nl", "sv", "cs", "hu", "ro", "el", "da", "nb", "fi", "sk", "hr", "bg", "uk", "sl", "lt", "lv", "et", "is", "tr", "bn", "ta", "ar", "he", "fa", "ur", "sw", "ka", "kk", "az", "sr", "mk", "sq") else language) + "/" + ("#" + anchor if anchor else "")
 
 
 def guide(path):

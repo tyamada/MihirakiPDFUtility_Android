@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">کیا منتخب صفحہ (%1$d) حذف کریں؟</item>
+    <item quantity="other">کیا منتخب صفحات (%1$d) حذف کریں؟</item>
+  </plurals>
+</resources>
