@@ -1,0 +1,39 @@
+【Emri i aplikacionit】
+Mihiraki: PDF Utility
+
+【Përshkrim i shkurtër】 (Maks. 80 karaktere)
+Bashkoni, ndani, rrotulloni dhe organizoni PDF për punë, studim dhe manga.
+
+【Përshkrim i plotë】 (Maks. 4000 karaktere)
+Mihiraki PDF Utility është një mjet i fuqishëm i krijuar për t'ju ndihmuar të organizoni, bashkoni, ndani dhe redaktoni skedarët PDF me lehtësi në pajisjen tuaj Android. Është ideal për punë, studime akademike, dokumente dorëzimi, si dhe për pamje me dy faqe, manga dhe libra të skanuar.
+
+【Veçoritë kryesore】
+■ Pamje me dy faqe (Mihiraki)
+Shikoni dy faqe krah për krah. Mbështet plotësisht drejtimin e leximit nga e djathta në të majtë (RTL) për libra japonezë dhe manga.
+
+■ Ndarje e avancuar
+Ndani faqet dyshe në faqe individuale. Mbështet si drejtimin vertikal (Majtas/Djathtas) ashtu edhe atë horizontal (Lart/Poshtë).
+
+■ Rirenditje intuitive
+Organizoni PDF-në tuaj thjesht duke zvarritur miniaturat. Bashkoni disa skedarë, futni faqe boshe dhe rrotulloni ose fshini faqe me lehtësi.
+
+■ Prerje e margjinave
+Hiqni margjinat e panevojshme nga dokumentet e skanuara duke specifikuar një përqindje për secilën anë.
+
+■ Siguria & metadatat
+Mbështetje për skedarë PDF të mbrojtur me fjalëkalim. Redaktoni vetitë e dokumentit si Titulli, Autori, Tema dhe Fjalët kyçe.
+
+■ Diagnostika & regjistrat e auditimit
+Ekzekutoni teste të shpejta diagnostikuese brenda aplikacionit dhe kontrolloni regjistrat lokalë (ruajtje 24-orëshe, mbrojtje privatësie pa transmetim të jashtëm, mundësi ndarjeje).
+
+■ Gati për kompjuter (ChromeOS)
+I përmirësuar për ekrane të mëdha dhe Chromebook me shkurtore tastiere dhe meny konteksti me klikim të djathtë.
+
+■ Parashikim në ekran të plotë
+Shqyrtoni faqet me rezolucion të lartë me zmadhim të rrjedhshëm me gishta dhe lundrim me rrëshqitje.
+
+■ Mbështetje shumëgjuhëshe
+Mbështet 14 gjuhë, duke përfshirë anglisht, shqip, japonisht, koreanisht, kinezisht, gjermanisht, frëngjisht, spanjisht, portugalisht, italisht e të tjera.
+
+■ Me fokus te privatësia
+I gjithë përpunimi i PDF-ve kryhet lokalisht në pajisjen tuaj. Skedarët tuaj nuk ngarkohen kurrë në serverë të jashtëm.

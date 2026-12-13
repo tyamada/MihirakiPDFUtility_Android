@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">Таңдалған бетті (%1$d) жою керек пе?</item>
+    <item quantity="other">Таңдалған беттерді (%1$d) жою керек пе?</item>
+  </plurals>
+</resources>
