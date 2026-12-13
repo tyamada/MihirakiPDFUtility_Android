@@ -2288,6 +2288,17 @@
       "reason": "Standard technical directional abbreviation (RTL)",
       "resource_folder": "values-sq",
       "reviewed_on": "2026-12-13"
+    },
+    {
+      "app": "Utility",
+      "file": "app/src/main/res/values-sq/strings.xml",
+      "locale": "sq",
+      "key": "toolbar_standard",
+      "source": "Standard",
+      "old": "Standard",
+      "reason": "Conventional Albanian noun for standard preset identical to English",
+      "resource_folder": "values-sq",
+      "reviewed_on": "2026-12-13"
     }
   ],
   "reviewed_technical_loanword_sentences": [
