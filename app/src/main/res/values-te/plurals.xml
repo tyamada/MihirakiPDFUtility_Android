@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">ఎంచుకున్న పేజీని (%1$d) తొలగించాలా?</item>
+    <item quantity="other">ఎంచుకున్న పేజీలను (%1$d) తొలగించాలా?</item>
+  </plurals>
+</resources>

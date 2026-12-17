@@ -1,0 +1,39 @@
+【Igama Lohlelo】
+Mihiraki: PDF Utility
+
+【Incazelo emfushane】 (Umkhawulo wezinhlamvu ezingama-80)
+Hlanganisa, hlukanisa, zungezisa ama-PDF omsebenzi, ukufunda nama-manga.
+
+【Incazelo ephelele】 (Umkhawulo wezinhlamvu ezingama-4000)
+I-Mihiraki PDF Utility iyithuluzi elinamandla eliklanyelwe ukukusiza ukuhlela, ukuhlanganisa, ukuhlukanisa, nokuhlela amafayela e-PDF kalula kudivayisi yakho ye-Android. Ilungele kakhulu umsebenzi, izifundo, amadokhumenti okuhanjiswa, kanye nokubuka amakhasi amabili, ama-manga, nezincwadi eziskeniwe.
+
+【Izici Eziyinhloko】
+■ Ukubuka Amakhasi Amabili (Mihiraki)
+Buka amakhasi amabili ngokuhambisana. Isekela ngokugcwele ukufunda kusuka kwesokudla kuya kwesokunxele (RTL) kwezincwadi zesiJapane nama-manga.
+
+■ Ukuhlukanisa Okuthuthukisiwe
+Hlukanisa amakhasi amabili ahlangene abe amakhasi ngamanye. Isekela kokubili ukuhlukanisa okuqondile (Kwesokunxele/Kwesokudla) nokuvundlile (Phezulu/Phansi).
+
+■ Ukuhlela Kabusha Okulula
+Hlela i-PDF yakho ngokuhudula izithonjana nje. Hlanganisa amafayela amaningi, faka amakhasi angenalutho, futhi uzungezise noma ususe amakhasi kalula.
+
+■ Ukunqampuna Imiphetho
+Susa imiphetho engadingeki emadokhumentini askeniwe ngokucacisa iphesenti ohlangothini ngalunye.
+
+■ Ukuphepha Nemethadatha
+Ukusekelwa kwamafayela e-PDF avikelwe ngephasiwedi. Hlela izici zedokhumenti njengesihloko, umbhali, isihloko esincane, namagama angukhiye.
+
+■ Ukuxilonga Namalogi Okuhlola
+Qalisa ukuhlolwa okusheshayo kokuxilonga ngaphakathi kohlelo futhi uhlole amalogi asendaweni (ukugcinwa amahora angama-24, ukuvikelwa kobumfihlo ngaphandle kokuthunyelwa ngaphandle, okwabelanayo).
+
+■ Ilungele Ideskithophu (ChromeOS)
+Ithuthukiselwe izikrini ezinkulu nama-Chromebook ngezinqamuleli zekhibhodi namamenyu okuchofoza kwesokudla.
+
+■ Ukubuka Kuqala Kwesikrini Esigcwele
+Hlola amakhasi ngokulungiswa okuphezulu ngokusondeza okushelelayo ngeminwe nokuswayipha phakathi kwamakhasi.
+
+■ Ukusekelwa Kwezilimi Eziningi
+Isekela izilimi eziningi okuhlanganisa isiZulu, isiNgisi, isiJapane, isiKorea, isiShayina, isiJalimane, isiFulentshi, iSpanishi, isiPutukezi, isiNtaliyane, nezinye.
+
+■ Igxile Kubumfihlo
+Konke ukucubungula kwe-PDF kwenzeka endaweni kudivayisi yakho. Amafayela akho awalokothi alayishwe kunoma yimaphi amaseva angaphandle.

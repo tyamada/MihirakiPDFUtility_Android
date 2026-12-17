@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">የተመረጠውን ገጽ (%1$d) ይሰረዝ?</item>
+    <item quantity="other">የተመረጡትን ገጾች (%1$d) ይሰረዙ?</item>
+  </plurals>
+</resources>

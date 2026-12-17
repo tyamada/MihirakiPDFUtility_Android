@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">തിരഞ്ഞെടുത്ത പേജ് (%1$d) ഇല്ലാതാക്കണോ?</item>
+    <item quantity="other">തിരഞ്ഞെടുത്ത പേജുകൾ (%1$d) ഇല്ലാതാക്കണോ?</item>
+  </plurals>
+</resources>

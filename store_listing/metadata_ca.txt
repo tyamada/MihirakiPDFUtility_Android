@@ -1,0 +1,39 @@
+【Nom de l’aplicació】
+Mihiraki: PDF Utility
+
+【Descripció breu】 (Màx. 80 caràcters)
+Combina, divideix, gira i ordena PDF per a feina, estudis i documents.
+
+【Descripció completa】 (Màx. 4000 caràcters)
+Mihiraki PDF Utility és una eina potent dissenyada per ajudar-vos a organitzar, combinar, dividir i editar fitxers PDF fàcilment al vostre dispositiu Android. És ideal per a la feina, estudis acadèmics, documents de lliurament, així com dobles pàgines (Mihiraki), manga i llibres escanejats.
+
+【Funcions principals】
+■ Vista a doble pàgina (Mihiraki)
+Mostra dues pàgines de costat. Compatible amb lectura de dreta a esquerra (RTL) per a llibres japonesos i manga.
+
+■ Divisió avançada
+Divideix dobles pàgines en pàgines individuals. Admet divisió vertical (esquerra/dreta) i horitzontal (dalt/baix).
+
+■ Reordenació intuïtiva
+Organitzeu el vostre PDF arrossegant miniatures. Combineu diversos fitxers, inseriu pàgines en blanc i gireu o suprimiu pàgines amb facilitat.
+
+■ Retall de marges
+Elimineu marges innecessaris de documents escanejats especificant un percentatge per a cada costat.
+
+■ Seguretat i metadades
+Compatible amb PDF protegits amb contrasenya. Editeu propietats del document com el títol, l’autor, l’assumpte i les paraules clau.
+
+■ Diagnòstic i registres d’auditoria
+Executeu proves ràpides de diagnòstic dins l’aplicació i reviseu registres locals d’auditoria (retenció de 24 hores, sense enviament extern automàtic i amb opció de compartir).
+
+■ Preparat per a escriptori (ChromeOS)
+Optimitzat per a pantalles grans i Chromebooks amb dreceres de teclat i menús contextuals del ratolí.
+
+■ Previsualització a pantalla completa
+Inspeccioneu pàgines en alta resolució amb zoom fluid amb els dits i navegació lliscant.
+
+■ Suport multilingüe
+Compatible amb diversos idiomes, inclosos català, espanyol, anglès, japonès, coreà, xinès, alemany, francès, italià, portuguès i més.
+
+■ Enfocament en la privadesa
+Tot el processament de PDF es fa localment al vostre dispositiu. Els vostres fitxers no es pugen mai automàticament a servidors externs.

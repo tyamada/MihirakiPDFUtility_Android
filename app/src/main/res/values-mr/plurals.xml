@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">निवडलेले पान (%1$d) हटवायचे का?</item>
+    <item quantity="other">निवडलेली पाने (%1$d) हटवायची का?</item>
+  </plurals>
+</resources>
