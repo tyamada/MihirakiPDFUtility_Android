@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">ಆಯ್ಕೆಮಾಡಿದ ಪುಟವನ್ನು (%1$d) ಅಳಿಸುವುದೇ?</item>
+    <item quantity="other">ಆಯ್ಕೆಮಾಡಿದ ಪುಟಗಳನ್ನು (%1$d) ಅಳಿಸುವುದೇ?</item>
+  </plurals>
+</resources>

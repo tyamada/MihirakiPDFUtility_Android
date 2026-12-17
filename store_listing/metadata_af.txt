@@ -1,0 +1,39 @@
+【App Name】
+Mihiraki: PDF Utility
+
+【Short description】 (Max 80 chars)
+Smelt saam, verdeel, draai en herrangskik PDF’s vir werk, studie en dokumente.
+
+【Full description】 (Max 4000 chars)
+Mihiraki PDF Utility is ’n kragtige nutsmiddel waarmee jy moeiteloos PDF-lêers kan orden, saamsmelt, verdeel en redigeer op jou Android-toestel. Ideaal vir werk, studie en inlewerdokumente, asook dubbelbladsye, manga en geskandeerde boeke.
+
+【Hooffunksies】
+■ Dubbelbladsyaansig (Mihiraki)
+Bekyk twee bladsye langs mekaar. Ondersteun volledig regs-na-links (RTL) leesrigting vir Japannese boeke en manga.
+
+■ Gevorderde verdeling
+Verdeel dubbelbladsye in afsonderlike bladsye. Ondersteun sowel vertikale (links/regs) as horisontale (bo/onder) verdeelrigtings.
+
+■ Intuïtiewe herrangskikking
+Orden jou PDF deur eenvoudig duimnaels te sleep. Smelt verskeie lêers saam, voeg leë bladsye in en draai of skrap bladsye met gemak.
+
+■ Kantlyne afsny
+Sny onnodige kantlyne van geskandeerde dokumente af deur ’n persentasie vir elke kant te spesifiseer.
+
+■ Sekuriteit & metadata
+Ondersteuning vir wagwoordbeskermde PDF’s. Redigeer dokumenteienskappe soos titel, outeur, subtitel en sleutelwoorde.
+
+■ Diagnostiek & ouditlogboeke
+Voer vinnige in-toep diagnostiese toetse uit en hersien plaaslike ouditlogboeke (24 uur behou, privaatheidsbeskermd sonder eksterne versending, deelbaar).
+
+■ Gereed vir rekenaar (ChromeOS)
+Geoptimaliseer vir groot skerms en Chromebooks met sleutelbordkortpaaie en muiskontekskieslyste.
+
+■ Volskermvoorskou
+Bekyk bladsye in hoë resolusie met gladde knyp-om-te-zoem en veegnavigasie.
+
+■ Meertalige ondersteuning
+Ondersteun 14 tale, insluitend Afrikaans, Engels, Italiaans, Japannees, Koreaans, Chinees, Duits, Frans, Spaans, Portugees en meer.
+
+■ Gefokus op privaatheid
+Alle PDF-verwerking geskied plaaslik op jou toestel. Jou lêers word nooit na eksterne bedieners opgelaai nie.

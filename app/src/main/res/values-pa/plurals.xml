@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">ਚੁਣਿਆ ਹੋਇਆ ਪੰਨਾ (%1$d) ਮਿਟਾਉਣਾ ਹੈ?</item>
+    <item quantity="other">ਚੁਣੇ ਹੋਏ ਪੰਨੇ (%1$d) ਮਿਟਾਉਣੇ ਹਨ?</item>
+  </plurals>
+</resources>

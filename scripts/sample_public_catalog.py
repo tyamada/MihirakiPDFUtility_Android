@@ -98,6 +98,11 @@ LABELS = {
     "kk": "Үлгі PDF файлдарын жүктеп алу", "az": "Nümunə PDF fayllarını endirin",
     "sr": "Преузимање примера PDF датотека", "mk": "Преземање примероци PDF",
     "sq": "Shkarko PDF-të shembull",
+    "mr": "नमुना PDF डाउनलोड करा", "te": "నమూనా PDF డౌన్‌లోడ్‌లు",
+    "gu": "નમૂના PDF ડાઉનલોડ કરો", "kn": "ಮಾದರಿ PDF ಡೌನ್‌ಲೋಡ್‌ಗಳು",
+    "ml": "സാമ്പിൾ PDF ഡൗൺലോഡുകൾ", "pa": "ਨਮੂਨਾ PDF ਡਾਊਨਲੋਡ",
+    "ca": "Baixa els PDF de mostra", "af": "Voorbeeld-PDF-aflaaie",
+    "zu": "Landa Ama-PDF Esampula", "am": "የናሙና PDF ውርዶች",
 }
 
 
@@ -117,7 +122,7 @@ def page_locale(path):
 
 def hub_url(path):
     language, anchor = page_locale(path)
-    return HUB + ("en" if language in ("ms", "th", "pl", "hi", "nl", "sv", "cs", "hu", "ro", "el", "da", "nb", "fi", "sk", "hr", "bg", "uk", "sl", "lt", "lv", "et", "is", "tr", "bn", "ta", "ar", "he", "fa", "ur", "sw", "ka", "kk", "az", "sr", "mk", "sq") else language) + "/" + ("#" + anchor if anchor else "")
+    return HUB + ("en" if language in ("ms", "th", "pl", "hi", "nl", "sv", "cs", "hu", "ro", "el", "da", "nb", "fi", "sk", "hr", "bg", "uk", "sl", "lt", "lv", "et", "is", "tr", "bn", "ta", "ar", "he", "fa", "ur", "sw", "ka", "kk", "az", "sr", "mk", "sq", "mr", "te", "gu", "kn", "ml", "pa", "ca", "af", "zu", "am") else language) + "/" + ("#" + anchor if anchor else "")
 
 
 def guide(path):
