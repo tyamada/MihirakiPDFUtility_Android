@@ -1,0 +1,39 @@
+【Ilova nomi】
+Mihiraki: PDF Utility
+
+【Qisqa tavsif】 (Maks. 80 belgi)
+Ish, oʻqish va hujjatlar uchun PDF birlashtiring, boʻling, buring va tartiblang.
+
+【Toʻliq tavsif】 (Maks. 4000 belgi)
+Mihiraki PDF Utility — Android qurilmangizda PDF fayllarini osongina tartiblash, birlashtirish, boʻlish va tahrirlash uchun yaratilgan kuchli vosita. Ish, oʻqish, topshiriladigan hujjatlar, shuningdek qoʻsh sahifalar, manga va skanerlangan kitoblar uchun juda qulay.
+
+【Asosiy funksiyalar】
+■ Qoʻsh sahifa koʻrinishi (Mihiraki)
+Ikki sahifani yonma-yon koʻring. Yapon kitoblari va mangalar uchun oʻngdan chapga (RTL) oʻqish yoʻnalishini toʻliq qoʻllab-quvvatlaydi.
+
+■ Kengaytirilgan sahifa boʻlish
+Qoʻsh sahifalarni alohida sahifalarga boʻling. Vertikal (Chap/Oʻng) va gorizontal (Yuqori/Pastki) boʻlish yoʻnalishlarini qoʻllab-quvvatlaydi.
+
+■ Qulay qayta tartiblash
+Eskizlarni oddiygina sudrab PDF faylingizni tartiblang. Bir nechta faylni birlashtiring, boʻsh sahifalar qoʻshing hamda sahifalarni osongina buring yoki oʻchiring.
+
+■ Chetlarni qirqish
+Har bir tomon uchun foizni koʻrsatib, skanerlangan hujjatlardagi ortiqcha chetlarni qirqing.
+
+■ Xavfsizlik va metamaʼlumotlar
+Parol bilan himoyalangan PDF fayllarini qoʻllab-quvvatlash. Sarlavha, Muallif, Mavzu va Kalit soʻzlar kabi hujjat xususiyatlarini tahrirlang.
+
+■ Diagnostika va audit jurnallari
+Ilova ichidagi tezkor diagnostika testlarini ishga tushiring va mahalliy audit jurnallarini koʻring (24 soatlik saqlash, tashqi uzatishsiz maxfiylik himoyasi, ulashish imkoniyati).
+
+■ Ish stoli uchun tayyor (ChromeOS)
+Klaviatura yorliqlari va sichqoncha kontekst menyulari bilan katta ekranlar va Chromebook qurilmalari uchun optimallashtirilgan.
+
+■ Toʻliq ekranda oldindan koʻrish
+Ravon kattalashtirish va surish bilan sahifalarni yuqori sifatda tekshiring.
+
+■ Koʻp tilli qoʻllab-quvvatlash
+Ingliz, oʻzbek, yapon, koreys, xitoy, nemis, fransuz, ispan, portugal, italyan va boshqa tillar bilan birga 14 tilni qoʻllab-quvvatlaydi.
+
+■ Maxfiylikka yoʻnaltirilgan
+Barcha PDF qayta ishlash qurilmangizda mahalliy bajariladi. Fayllaringiz hech qachon tashqi serverlarga yuklanmaydi.

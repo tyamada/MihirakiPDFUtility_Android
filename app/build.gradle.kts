@@ -14,8 +14,8 @@ android {
         applicationId = "com.takumayamada22.pdfutility"
         minSdk = 26
         targetSdk = 36
-        versionCode = 39
-        versionName = "1.2.23"
+        versionCode = 40
+        versionName = "1.2.24"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -175,18 +175,20 @@ tasks.register("preBundleDocumentationCheck") {
         val resDir = File(rootDir, "app/src/main/res")
         val requiredLocales = listOf(
             "values", "values-af", "values-am", "values-ar", "values-az",
-            "values-bg", "values-bn", "values-ca", "values-cs", "values-da",
-            "values-de", "values-el", "values-es", "values-et", "values-fa",
-            "values-fi", "values-fr", "values-gu", "values-hi", "values-hr",
-            "values-hu", "values-in", "values-is", "values-it", "values-iw",
-            "values-ja", "values-ka", "values-kk", "values-kn", "values-ko",
-            "values-lt", "values-lv", "values-mk", "values-ml", "values-mr",
-            "values-ms", "values-nb", "values-ne", "values-nl", "values-pa",
-            "values-pl", "values-pt", "values-ro", "values-sk", "values-sl",
+            "values-be", "values-bg", "values-bn", "values-ca", "values-cs",
+            "values-da", "values-de", "values-el", "values-es", "values-et",
+            "values-eu", "values-fa", "values-fi", "values-fr", "values-gl",
+            "values-gu", "values-hi", "values-hr", "values-hu", "values-hy",
+            "values-in", "values-is", "values-it", "values-iw", "values-ja",
+            "values-ka", "values-kk", "values-km", "values-kn", "values-ko",
+            "values-ky", "values-lo", "values-lt", "values-lv", "values-mk",
+            "values-ml", "values-mn", "values-mr", "values-ms", "values-my",
+            "values-nb", "values-ne", "values-nl", "values-pa", "values-pl",
+            "values-pt", "values-ro", "values-si", "values-sk", "values-sl",
             "values-sq", "values-sr", "values-sv", "values-sw", "values-ta",
             "values-te", "values-th", "values-tl", "values-tr", "values-uk",
-            "values-ur", "values-vi", "values-zh-rCN", "values-zh-rHK",
-            "values-zh-rTW", "values-zu"
+            "values-ur", "values-uz", "values-vi", "values-zh-rCN",
+            "values-zh-rHK", "values-zh-rTW", "values-zu"
         )
         val missingLocales = requiredLocales.filter { locale ->
             !File(resDir, "$locale/strings.xml").exists()

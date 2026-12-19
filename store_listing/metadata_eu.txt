@@ -1,0 +1,39 @@
+【Aplikazioaren izena】
+Mihiraki: PDF Utility
+
+【Deskribapen laburra】 (Gehienez 80 karaktere)
+Bateratu, zatitu, biratu eta ordenatu PDFak lanerako eta ikasketetarako.
+
+【Deskribapen osoa】 (Gehienez 4000 karaktere)
+Mihiraki PDF Utility tresna indartsua da zure Android gailuan PDF fitxategiak erraz antolatzeko, bateratzeko, zatitzeko eta editatzeko. Ezin hobea da lanerako, ikasketetarako, entrega-dokumentuetarako, baita orri bikoitzetarako (Mihiraki), mangetarako eta eskaneatutako liburuetarako ere.
+
+【Eginbide nagusiak】
+■ Orri bikoitzeko ikuspegia (Mihiraki)
+Ikusi bi orri elkarren ondoan. Eskuinetik ezkerrera (RTL) irakurtzeko norabidearen euskarri osoa japonierazko liburu eta mangetarako.
+
+■ Zatiketa aurreratua
+Zatitu orri bikoitzak orri bakarretan. Zatiketa bertikala (ezker/eskuin) eta horizontala (goian/behean) onartzen ditu.
+
+■ Berrantolaketa intuitiboa
+Antolatu zure PDFa koadro txikiak arrastatuz. Bateratu hainbat fitxategi, txertatu orri zuriak eta biratu edo ezabatu orriak erraz.
+
+■ Marjinen mozketa
+Kendu beharrezkoak ez diren marjinak eskaneatutako dokumentuetatik, alde bakoitzeko ehunekoa zehaztuz.
+
+■ Segurtasuna eta metadatuak
+Pasahitzarekin babestutako PDFekin bateragarria. Editatu dokumentuaren propietateak, hala nola izenburua, egilea, gaia eta gako-hitzak.
+
+■ Diagnostikoa eta auditoretza-erregistroak
+Exekutatu aplikazio barruko diagnostiko-proba azkarrak eta berrikusi tokiko auditoretza-erregistroak (24 orduko atxikipena, kanpoko transmisio automatikorik gabe eta partekatzeko aukerarekin).
+
+■ Mahaigainerako prest (ChromeOS)
+Pantaila handietarako eta Chromebook-etarako optimizatua, teklatu-lasterbideekin eta saguaren testuinguru-menuekin.
+
+■ Pantaila osoko aurrebista
+Ikuskatu orriak bereizmen handian, atzamarrekin zoom leuna eginez eta irristatuz nabigatuz.
+
+■ Hizkuntza anitzeko euskarria
+Hainbat hizkuntza onartzen ditu, besteak beste euskara, gaztelania, ingelesa, japoniera, koreera, txinera, alemana, frantsesa, italiera, portugesa eta gehiago.
+
+■ Pribatutasuna ardatz
+PDF prozesamendu guztia lokalean egiten da zure gailuan. Zure fitxategiak ez dira inoiz automatikoki kanpoko zerbitzarietara igotzen.

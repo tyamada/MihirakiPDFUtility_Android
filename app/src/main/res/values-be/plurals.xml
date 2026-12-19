@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">Выдаліць выбраную старонку (%1$d)?</item>
+    <item quantity="few">Выдаліць выбраныя старонкі (%1$d)?</item>
+    <item quantity="many">Выдаліць выбраныя старонкі (%1$d)?</item>
+    <item quantity="other">Выдаліць выбраныя старонкі (%1$d)?</item>
+  </plurals>
+</resources>

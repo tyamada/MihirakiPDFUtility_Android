@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mihiraki: PDF Utility - Android-д зориулсан PDF засварлагч</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="lang-toggle">
+        <select aria-label="Хэл" onchange="location.href=this.value;">
+            <option value="index.html">English</option>
+            <option value="index_ja.html">日本語 (Japanese)</option>
+            <option value="index_ko.html">한국어 (Korean)</option>
+            <option value="index_zh.html">简体中文 (Simplified Chinese)</option>
+            <option value="index_zh_tw.html">繁體中文 (台灣)</option>
+            <option value="index_zh_hk.html">繁體中文 (香港)</option>
+            <option value="index_de.html">Deutsch (German)</option>
+            <option value="index_fr.html">Français (French)</option>
+            <option value="index_es.html">Español (Spanish)</option>
+            <option value="index_pt.html">Português (Portuguese)</option>
+            <option value="index_it.html">Italiano (Italian)</option>
+            <option value="index_vi.html">Tiếng Việt (Vietnamese)</option>
+            <option value="index_tl.html">Filipino (Tagalog)</option>
+            <option value="index_ne.html">नेपाली (Nepali)</option>
+            <option value="index_in.html">Bahasa Indonesia</option>
+            <option value="index_ms.html">Bahasa Melayu</option>
+            <option value="index_th.html">ไทย (Thai)</option>
+            <option value="index_pl.html">Polski (Polish)</option>
+            <option value="index_hi.html">हिन्दी (Hindi)</option>
+            <option value="index_nl.html">Nederlands (Dutch)</option>
+            <option value="index_sv.html">Svenska (Swedish)</option>
+            <option value="index_cs.html">Čeština (Czech)</option>
+            <option value="index_hu.html">Magyar (Hungarian)</option>
+            <option value="index_ro.html">Română (Romanian)</option>
+            <option value="index_el.html">Ελληνικά (Greek)</option>
+            <option value="index_da.html">Dansk (Danish)</option>
+            <option value="index_nb.html">Norsk bokmål (Norwegian)</option>
+            <option value="index_fi.html">Suomi (Finnish)</option>
+            <option value="index_sk.html">Slovenčina (Slovak)</option>
+            <option value="index_hr.html">Hrvatski (Croatian)</option>
+            <option value="index_bg.html">Български (Bulgarian)</option>
+            <option value="index_uk.html">Українська (Ukrainian)</option>
+            <option value="index_sl.html">Slovenščina (Slovenian)</option>
+            <option value="index_lt.html">Lietuvių (Lithuanian)</option>
+            <option value="index_lv.html">Latviešu (Latvian)</option>
+            <option value="index_et.html">Eesti (Estonian)</option>
+            <option value="index_is.html">Íslenska (Icelandic)</option>
+            <option value="index_tr.html">Türkçe (Turkish)</option>
+            <option value="index_bn.html">বাংলা (Bengali)</option>
+            <option value="index_ta.html">தமிழ் (Tamil)</option>
+            <option value="index_ar.html">العربية (Arabic)</option>
+            <option value="index_he.html">עברית (Hebrew)</option>
+            <option value="index_fa.html">فارسی (Persian)</option>
+            <option value="index_ur.html">اردو (Urdu)</option>
+            <option value="index_sw.html">Kiswahili (Swahili)</option>
+            <option value="index_ka.html">ქართული (Georgian)</option>
+            <option value="index_kk.html">Қазақша (Kazakh)</option>
+            <option value="index_az.html">Azərbaycan dili (Azerbaijani)</option>
+            <option value="index_sr.html">Српски (Serbian)</option>
+            <option value="index_mk.html">Македонски (Macedonian)</option>
+            <option value="index_sq.html">Shqip (Albanian)</option>
+            <option value="index_mr.html">मराठी (Marathi)</option>
+            <option value="index_te.html">తెలుగు (Telugu)</option>
+            <option value="index_gu.html">ગુજરાતી (Gujarati)</option>
+            <option value="index_kn.html">ಕನ್ನಡ (Kannada)</option>
+            <option value="index_ml.html">മലയാളം (Malayalam)</option>
+            <option value="index_pa.html">ਪੰਜਾਬੀ (Punjabi)</option>
+            <option value="index_ca.html">Català (Catalan)</option>
+            <option value="index_af.html">Afrikaans</option>
+            <option value="index_zu.html">isiZulu (Zulu)</option>
+            <option value="index_am.html">አማርኛ (Amharic)</option>
+            <option value="index_my.html">မြန်မာ (Burmese)</option>
+            <option value="index_km.html">ខ្មែរ (Khmer)</option>
+            <option value="index_lo.html">ລາວ (Lao)</option>
+            <option value="index_si.html">සිංහල (Sinhala)</option>
+            <option value="index_hy.html">Հայերեն (Armenian)</option>
+            <option value="index_mn.html" selected>Монгол (Mongolian)</option>
+            <option value="index_uz.html">Oʻzbekcha (Uzbek)</option>
+            <option value="index_ky.html">Кыргызча (Kyrgyz)</option>
+            <option value="index_eu.html">Euskara (Basque)</option>
+            <option value="index_gl.html">Galego (Galician)</option>
+            <option value="index_be.html">Беларуская (Belarusian)</option>
+        </select>
+    </div>
+
+    <div class="nav">
+        <a href="index_mn.html">Нүүр хуудас</a>
+        <a href="privacy_mn.html">Нууцлалын бодлого</a>
+        <a href="support_mn.html">Дэмжлэг</a>
+    </div>
+
+    <header>
+        <img src="icon/MihirakiPDFUtility-icon-512.png" alt="Mihiraki: PDF Utility дүрс" style="max-width: 100px; height: auto;">
+        <h1 style="text-align: center;">Mihiraki: PDF Utility</h1>
+        <p class="tagline">Ажил, хичээл, мангад зориулсан хялбар хэрэгслээр PDF файлуудыг цэгцлэх, нэгтгэх, хуваах, эргүүлэх, засварлах.</p>
+        <p style="text-align: center; margin-top: 1rem;"><a href="https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.23-sideload-test.1" style="display: inline-block; background-color: #007074; color: #fff; padding: 0.65rem 1.25rem; border-radius: 8px; text-decoration: none; font-weight: bold;">Туршилтын Sideload APK хувилбар (GitHub)</a></p>
+    </header>
+
+    <section id="about">
+        <h2 style="text-align: center;">Аппын тухай</h2>
+        <div class="content-area">
+            <p>Mihiraki PDF Utility нь уншигчид болон баримт бичиг зохион байгуулахад зориулсан олон талт хэрэгсэл юм. Та сканнердсан ном цэгцлэх, баримт нэгтгэх эсвэл хуудасны дарааллыг өөрчлөх аль ч үед ойлгомжтой интерфэйс нь Android төхөөрөмж дээр хурдан, хялбар ажиллах боломжийг олгоно.</p>
+            <p>
+                <img src="images/feature-graphic-en.png" alt="Үндсэн боломжуудын тойм" style="width: 80%; margin-top: 20px; border-radius: 10px;">
+            </p>
+        </div>
+    </section>
+
+    <section id="features">
+        <h2 style="text-align: center;">Үндсэн боломжууд</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Давхар хуудас харагдац (Mihiraki)</h3>
+                <p>Хоёр хуудсыг зэрэгцүүлэн харна уу. Манга болон япон номд зориулсан зүүнээс баруун (LTR) ба баруунаас зүүн (RTL) унших чиглэлийг дэмждэг.</p>
+                <img src="screenshots/smartphone/en_phone_02_spread_landscape.png" alt="Давхар хуудас харагдацын жишээ (ухаалаг утас)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>Ухаалаг хуудас хуваалт</h3>
+                <p>Давхар хуудсуудыг дан хуудас болгон хялбар хуваана уу. Босоо (Зүүн/Баруун) болон хэвтээ (Дээд/Доод) хуваах чиглэлийг дэмждэг.</p>
+                <img src="screenshots/tablet_10/en_tablet10_01_page_grid_landscape.png" alt="Хуудас хуваах жишээ (таблет)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>Чирж дараалал өөрчлөх</h3>
+                <p>Жижиг зургуудыг чирж PDF хуудасны дарааллыг хялбар өөрчилнө үү. Нэг эсвэл олон хуудсыг нэгэн зэрэг шилжүүлээрэй.</p>
+                <img src="screenshots/smartphone/en_phone_03_page_edit_portrait.png" alt="Хуудас цэгцлэх жишээ (ухаалаг утас)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>PDF нэгтгэх ба нэмэх</h3>
+                <p>Олон PDF файлыг нэг баримт болгон нэгтгэж, хоосон хуудас оруулж, сонгосон хуудсуудыг хялбар эргүүлээрэй.</p>
+                <img src="screenshots/tablet_7/en_tablet7_05_insert_pdf_landscape.png" alt="PDF нэгтгэх жишээ (таблет)" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>Оношилгоо ба бүртгэл</h3>
+                <p>Суурилагдсан оношилгоо болон гүйцэтгэлийн сорилыг ажиллуулж, нууцлал хамгаалагдсан дотоод үйлдлийн бүртгэлийг шалгаарай (24 цаг хадгалагдана, офлайн боловсруулалт, гадагш автоматаар илгээхгүй).</p>
+            </div>
+            <div class="feature-card">
+                <h3>Дасан зохицох цэс ба тохируулга</h3>
+                <p>Дэлгэцэнд автоматаар тохирно: 840 dp ба түүнээс өргөн дэлгэцэд хэвтээ цэсийн мөр, жижиг дэлгэцэд доод цэс, мөн Сонголтууд хэсгээр тохируулах хэрэгслийн самбарын товчлуурууд.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Интерактив заавар хөтөч</h3>
+                <p>Шинэ хэрэглэгчдэд зориулсан алхамчилсан заавар: «Дахин бүү харуул» сонголт, жишээ PDF шуурхай турших, мөн Тусламж хэсгээс хүссэн үедээ дахин нээх боломжтой.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="device-showcase">
+        <h2 style="text-align: center;">Бүх төхөөрөмжид оновчлогдсон</h2>
+        <p style="text-align: center;">Ухаалаг утас, таблет болон ChromeOS зэрэг компьютерын орчинд жигд ажиллахаар бүтээгдсэн.</p>
+        <div style="text-align: center; margin-top: 30px;">
+            <img src="screenshots/smartphone/en_phone_06_properties_portrait.png" alt="Ухаалаг утасны жишээ" style="width: 30%; margin: 10px;">
+            <img src="screenshots/tablet_10/en_tablet10_06_properties_landscape.png" alt="Таблетын жишээ" style="width: 30%; margin: 10px;">
+            <img src="screenshots/chromebook/en_desktop_06_properties_landscape.png" alt="Chromebook-ийн жишээ" style="width: 30%; margin: 10px;">
+        </div>
+    </section>
+
+    <section id="sample-pdfs">
+        <h2 style="text-align: center;">Жишээ PDF файлууд</h2>
+        <div class="content-area" style="max-width: 800px; margin: 0 auto; text-align: left;">
+            <p style="text-align: center;">Аппыг туршиж үзэхийн тулд PDF форматын жишээ манга файлуудыг татаж авна уу:</p>
+            <p>14 хэлээр (17 хэлний хувилбараар) нийт 51 файл бэлэн байгаа бөгөөд хэл бүрд 3 бүлэгтэй. Татсан файлуудыг хэмжээ болон SHA-256 шалгах нийлбэрээр баталгаажуулж, өмнө нь байсан файлуудыг хэвээр хадгална.</p>
+            <p class="sample-hub"><a href="https://tyamada.github.io/manga-prompt-kit/samples/en/">Жишээ PDF татах</a></p>
+            <div style="margin-top: 20px; font-size: 0.9em; line-height: 1.6; border-top: 1px solid #ddd; padding-top: 15px;">
+                <p><strong>«The Try-It Club» 1–3-р бүлэг</strong><br>
+                © 2026 Komairo Hiyori</p>
+                <p>Хэвлэн нийтлэгчийн зохиогчийн эрхтэй энэхүү бүтээлийн хэсгүүд нь <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> лицензийн дагуу түгээгдэнэ.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="video-guides">
+        <h2>Видео гарын авлага</h2>
+        <p>Видео гарын авлагууд англи хэл дээр бөгөөд YouTube дээр нээгдэнэ.</p>
+        <ul>
+            <li><a href="https://www.youtube.com/playlist?list=PLa-QGEwHSDRo">Видео гарын авлагын жагсаалт (5 видео)</a></li>
+        </ul>
+    </section>
+
+    <footer style="text-align: center; margin-top: 50px; padding: 20px; border-top: 1px solid #ccc;">
+        <p>&copy; 2026 Takuma Yamada. Built with Jetpack Compose.</p>
+    </footer>
+</body>
+</html>
