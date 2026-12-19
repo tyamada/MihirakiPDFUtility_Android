@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">Tanlangan sahifa (%1$d) oʻchirilsinmi?</item>
+    <item quantity="other">Tanlangan sahifalar (%1$d) oʻchirilsinmi?</item>
+  </plurals>
+</resources>

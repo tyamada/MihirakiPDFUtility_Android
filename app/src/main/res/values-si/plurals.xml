@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">තෝරාගත් පිටුව (%1$d) මකන්නද?</item>
+    <item quantity="other">තෝරාගත් පිටු (%1$d) මකන්නද?</item>
+  </plurals>
+</resources>

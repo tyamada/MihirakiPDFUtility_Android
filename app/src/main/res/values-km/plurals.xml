@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="other">លុបទំព័រដែលបានជ្រើស (%1$d ទំព័រ) ឬ?</item>
+  </plurals>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="other">ရွေးချယ်ထားသော စာမျက်နှာ (%1$d မျက်နှာ) ကို ဖျက်မလား?</item>
+  </plurals>
+</resources>

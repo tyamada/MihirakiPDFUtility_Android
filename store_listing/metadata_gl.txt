@@ -1,0 +1,39 @@
+【Nome da aplicación】
+Mihiraki: PDF Utility
+
+【Descrición breve】 (Máx. 80 caracteres)
+Combina, divide, xira e ordena PDF para traballo, estudos e documentos.
+
+【Descrición completa】 (Máx. 4000 caracteres)
+Mihiraki PDF Utility é unha ferramenta potente deseñada para axudarche a organizar, combinar, dividir e editar ficheiros PDF facilmente no teu dispositivo Android. É ideal para o traballo, estudos académicos, documentos de entrega, así como dobres páxinas (Mihiraki), manga e libros escaneados.
+
+【Funcións principais】
+■ Vista a dobre páxina (Mihiraki)
+Mostra dúas páxinas xuntas. Compatible con lectura de dereita a esquerda (RTL) para libros xaponeses e manga.
+
+■ División avanzada
+Divide dobres páxinas en páxinas individuais. Admite división vertical (esquerda/dereita) e horizontal (arriba/abaixo).
+
+■ Reordenación intuitiva
+Organiza o teu PDF arrastrando miniaturas. Combina varios ficheiros, insire páxinas en branco e xira ou elimina páxinas con facilidade.
+
+■ Recorte de marxes
+Elimina marxes innecesarias de documentos escaneados especificando unha porcentaxe para cada lado.
+
+■ Seguridade e metadatos
+Compatible con PDF protexidos con contrasinal. Edita propiedades do documento como o título, o autor, o asunto e as palabras clave.
+
+■ Diagnóstico e rexistros de auditoría
+Executa probas rápidas de diagnóstico dentro da aplicación e revisa rexistros locais de auditoría (retención de 24 horas, sen envío externo automático e con opción de compartir).
+
+■ Preparado para escritorio (ChromeOS)
+Optimizado para pantallas grandes e Chromebooks con atallos de teclado e menús contextuais do rato.
+
+■ Previsualización a pantalla completa
+Inspecciona páxinas en alta resolución con zoom fluído cos dedos e navegación deslizante.
+
+■ Compatibilidade multilingüe
+Compatible con varios idiomas, incluídos galego, español, inglés, xaponés, coreano, chinés, alemán, francés, italiano, portugués e máis.
+
+■ Enfoque na privacidade
+Todo o procesamento de PDF realízase localmente no teu dispositivo. Os teus ficheiros nunca se cargan automaticamente a servidores externos.

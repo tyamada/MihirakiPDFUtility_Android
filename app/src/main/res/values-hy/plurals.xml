@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="dialog_delete_desc">
+    <item quantity="one">Ջնջե՞լ նշված էջը (%1$d)։</item>
+    <item quantity="other">Ջնջե՞լ նշված էջերը (%1$d)։</item>
+  </plurals>
+</resources>
