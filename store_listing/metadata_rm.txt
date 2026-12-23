@@ -1,0 +1,39 @@
+【App Name】
+Mihiraki: PDF Utility
+
+【Short description】 (Max 80 chars)
+Visualisar, parter e fusiunar PDFs. Ideal per e-books, mangas e documents.
+
+【Full description】 (Max 4000 chars)
+Mihiraki PDF Utility è in utensil pussant concepì per as gidar a leger ed organisar datotecas PDF senza fadia sin Voss apparat Android. El è optimà spezialmain per vistas dublas (Mihiraki), mangas, cudeschs scannads ed administraziun professiunala da documents.
+
+【Key Features】
+■ Vista dubla (Mihiraki)
+Mussar duas paginas ina dasper l’autra. Sustegn cumplet per la direcziun da lectura da dretga a sanestra (RTL) per cudeschs giapunais e mangas.
+
+■ Partiziun avanzada
+Parter paginas dublas en paginas singulas. Sustegna tant la partiziun verticala (Sanestra/Dretga) sco l’orizontala (Sura/Sut).
+
+■ Reordinaziun intuitiva
+Organisai Voss PDF simplamain cun trair las miniaturas. Fusiunai pliras datotecas, inseri paginas vidas e rotai u stizzai paginas cun facilitad.
+
+■ Tagliar urs
+Allontanai urs betg necessaris da documents scannads cun inditgar ina procentuala per mintga vart.
+
+■ Segirezza & metadatas
+Sustegn per PDFs protegids cun pled-clav. Elavurai las caracteristicas dal document sco titel, autur, tema e pleds-clav.
+
+■ Diagnostica & protocols d’audit
+Exequi tests da diagnostica sperts en l’app e controllai protocols d’audit locals (conservaziun da 24 uras, protegids tenor la protecziun da datas senza transmissiun externa, cundividibels).
+
+■ Pront per desktop (ChromeOS)
+Optimà per gronds visurs e Chromebooks cun cumbinaziuns da tastas e menus contextuals da la mieur.
+
+■ Prevista sin visur cumplet
+Examinai paginas en auta resoluziun cun zoom fluid e navigaziun a stritgar.
+
+■ Sustegn multiling
+Sustegna 14 linguas inclus rumantsch, englais, talian, tudestg, franzos, giapunais, corean, chinais, spagnol, portugais ed autras.
+
+■ Focus sin protecziun da datas
+Tutta l’elavuraziun dals PDFs succeda localmain sin Voss apparat. Vossas datotecas na vegnan mai chargiadas sin servers externs.

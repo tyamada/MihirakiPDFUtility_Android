@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mihiraki: Two-Page PDF Utility - Éditeur PDF pour Android</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body lang="fr-CA">
+    <div class="lang-toggle">
+        <select aria-label="Langue" onchange="location.href=this.value;">
+            <option value="index.html">English</option>
+            <option value="index_ja.html">日本語 (Japanese)</option>
+            <option value="index_ko.html">한국어 (Korean)</option>
+            <option value="index_zh.html">简体中文 (Simplified Chinese)</option>
+            <option value="index_zh_tw.html">繁體中文 (台灣)</option>
+            <option value="index_zh_hk.html">繁體中文 (香港)</option>
+            <option value="index_de.html">Deutsch (German)</option>
+            <option value="index_fr.html">Français (French)</option>
+            <option value="index_es.html">Español (Spanish)</option>
+            <option value="index_pt.html">Português (Portuguese)</option>
+            <option value="index_it.html">Italiano (Italian)</option>
+            <option value="index_vi.html">Tiếng Việt (Vietnamese)</option>
+            <option value="index_tl.html">Filipino (Tagalog)</option>
+            <option value="index_ne.html">नेपाली (Nepali)</option>
+            <option value="index_in.html">Bahasa Indonesia</option>
+            <option value="index_ms.html">Bahasa Melayu</option>
+            <option value="index_th.html">ไทย (Thai)</option>
+            <option value="index_pl.html">Polski (Polish)</option>
+            <option value="index_hi.html">हिन्दी (Hindi)</option>
+            <option value="index_nl.html">Nederlands (Dutch)</option>
+            <option value="index_sv.html">Svenska (Swedish)</option>
+            <option value="index_cs.html">Čeština (Czech)</option>
+            <option value="index_hu.html">Magyar (Hungarian)</option>
+            <option value="index_ro.html">Română (Romanian)</option>
+            <option value="index_el.html">Ελληνικά (Greek)</option>
+            <option value="index_da.html">Dansk (Danish)</option>
+            <option value="index_nb.html">Norsk bokmål (Norwegian)</option>
+            <option value="index_fi.html">Suomi (Finnish)</option>
+            <option value="index_sk.html">Slovenčina (Slovak)</option>
+            <option value="index_hr.html">Hrvatski (Croatian)</option>
+            <option value="index_bg.html">Български (Bulgarian)</option>
+            <option value="index_uk.html">Українська (Ukrainian)</option>
+            <option value="index_sl.html">Slovenščina (Slovenian)</option>
+            <option value="index_lt.html">Lietuvių (Lithuanian)</option>
+            <option value="index_lv.html">Latviešu (Latvian)</option>
+            <option value="index_et.html">Eesti (Estonian)</option>
+            <option value="index_is.html">Íslenska (Icelandic)</option>
+            <option value="index_tr.html">Türkçe (Turkish)</option>
+            <option value="index_bn.html">বাংলা (Bengali)</option>
+            <option value="index_ta.html">தமிழ் (Tamil)</option>
+            <option value="index_ar.html">العربية (Arabic)</option>
+            <option value="index_he.html">עברית (Hebrew)</option>
+            <option value="index_fa.html">فارسی (Persian)</option>
+            <option value="index_ur.html">اردو (Urdu)</option>
+            <option value="index_sw.html">Kiswahili (Swahili)</option>
+            <option value="index_ka.html">ქართული (Georgian)</option>
+            <option value="index_kk.html">Қазақша (Kazakh)</option>
+            <option value="index_az.html">Azərbaycan dili (Azerbaijani)</option>
+            <option value="index_sr.html">Српски (Serbian)</option>
+            <option value="index_mk.html">Македонски (Macedonian)</option>
+            <option value="index_sq.html">Shqip (Albanian)</option>
+            <option value="index_mr.html">मराठी (Marathi)</option>
+            <option value="index_te.html">తెలుగు (Telugu)</option>
+            <option value="index_gu.html">ગુજરાતી (Gujarati)</option>
+            <option value="index_kn.html">ಕನ್ನಡ (Kannada)</option>
+            <option value="index_ml.html">മലയാളം (Malayalam)</option>
+            <option value="index_pa.html">ਪੰਜਾਬੀ (Punjabi)</option>
+            <option value="index_ca.html">Català (Catalan)</option>
+            <option value="index_af.html">Afrikaans</option>
+            <option value="index_zu.html">isiZulu (Zulu)</option>
+            <option value="index_am.html">አማርኛ (Amharic)</option>
+            <option value="index_my.html">မြန်မာ (Burmese)</option>
+            <option value="index_km.html">ខ្មែរ (Khmer)</option>
+            <option value="index_lo.html">ລາວ (Lao)</option>
+            <option value="index_si.html">සිංහල (Sinhala)</option>
+            <option value="index_hy.html">Հայերեն (Armenian)</option>
+            <option value="index_mn.html">Монгол (Mongolian)</option>
+            <option value="index_uz.html">Oʻzbekcha (Uzbek)</option>
+            <option value="index_ky.html">Кыргызча (Kyrgyz)</option>
+            <option value="index_eu.html">Euskara (Basque)</option>
+            <option value="index_gl.html">Galego (Galician)</option>
+            <option value="index_be.html">Беларуская (Belarusian)</option>
+            <option value="index_rm.html">Rumantsch (Romansh)</option>
+            <option value="index_pt_pt.html">Português (Portugal)</option>
+            <option value="index_fr_ca.html" selected>Français (Canada)</option>
+        </select>
+    </div>
+
+    <div class="nav">
+        <a href="index_fr_ca.html">Accueil</a>
+        <a href="privacy_fr_ca.html">Confidentialité</a>
+        <a href="support_fr_ca.html">Soutien</a>
+    </div>
+
+    <header>
+        <img src="icon/MihirakiPDFUtility-icon-512.png" alt="Icône Mihiraki: Two-Page PDF Utility" style="max-width: 100px; height: auto;">
+        <h1 style="text-align: center;">Mihiraki: Two-Page PDF Utility</h1>
+        <p class="tagline">Affichage en double page, division et fusion intuitives de fichiers PDF pour Android.</p>
+        <p style="text-align: center; margin-top: 1rem;"><a href="https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/v1.2.24-sideload-test.1" style="display: inline-block; background-color: #007074; color: #fff; padding: 0.65rem 1.25rem; border-radius: 8px; text-decoration: none; font-weight: bold;">APK d’essai (GitHub)</a></p>
+    </header>
+
+    <section id="about">
+        <h2 style="text-align: center;">À propos</h2>
+        <div class="content-area">
+            <p>Mihiraki PDF Utility est un outil polyvalent conçu pour les lecteurs et les créateurs. Organisez vos livres numérisés, fusionnez des documents et réorganisez vos pages en toute simplicité.</p>
+            <p>
+                <img src="images/feature-graphic-en.png" alt="Fonctionnalités" style="width: 80%; margin-top: 20px; border-radius: 10px;">
+            </p>
+        </div>
+    </section>
+
+    <section id="features">
+        <h2 style="text-align: center;">Fonctionnalités clés</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Vue double page (Mihiraki)</h3>
+                <p>Affichez deux pages côte à côte. Prend en charge le sens de lecture de droite à gauche (RTL).</p>
+                <img src="screenshots/smartphone/en_phone_02_spread_landscape.png" alt="Exemple de vue" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>Division intelligente</h3>
+                <p>Divisez les doubles pages en pages individuelles (à la verticale et à l’horizontale).</p>
+                <img src="screenshots/tablet_10/en_tablet10_01_page_grid_landscape.png" alt="Exemple de division" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>Réorganisation intuitive</h3>
+                <p>Glissez-déposez les vignettes pour organiser l’ordre des pages.</p>
+                <img src="screenshots/smartphone/en_phone_03_page_edit_portrait.png" alt="Exemple de réorganisation" style="max-width: 100%; margin-top: 10px;">
+            </div>
+            <div class="feature-card">
+                <h3>Fusion et ajout</h3>
+                <p>Combinez plusieurs fichiers PDF ou ajoutez des pages facilement.</p>
+                <img src="screenshots/tablet_7/en_tablet7_05_insert_pdf_landscape.png" alt="Exemple de fusion" style="max-width: 100%; margin-top: 10px;">
+            </div>
+        </div>
+    </section>
+
+    <section id="device-showcase">
+        <h2 style="text-align: center;">Multi-appareils</h2>
+        <p style="text-align: center;">Fonctionne parfaitement sur téléphones intelligents, tablettes et Chromebooks.</p>
+        <div style="text-align: center; margin-top: 30px;">
+            <img src="screenshots/smartphone/en_phone_06_properties_portrait.png" alt="Téléphone intelligent" style="width: 30%; margin: 10px;">
+            <img src="screenshots/tablet_10/en_tablet10_06_properties_landscape.png" alt="Tablette" style="width: 30%; margin: 10px;">
+            <img src="screenshots/chromebook/en_desktop_06_properties_landscape.png" alt="Chromebook" style="width: 30%; margin: 10px;">
+        </div>
+    </section>
+
+    <section id="sample-pdfs">
+        <h2 style="text-align: center;">PDF d’exemple</h2>
+        <div class="content-area" style="max-width: 800px; margin: 0 auto; text-align: left;">
+            <p style="text-align: center;">Téléchargez des mangas PDF d’exemple pour essayer l’application :</p>
+            <p>51 PDF en 14 langues et 17 variantes linguistiques et régionales, avec trois épisodes chacune. Espagne/Amérique latine, Brésil/Portugal et Taïwan/Hong Kong sont séparés. L’édition de Hong Kong utilise le chinois écrit standard, et non le cantonais familier. La taille et l’empreinte SHA-256 sont vérifiées; les anciens PDF sont conservés.</p>
+            <p class="sample-hub"><a href="https://tyamada.github.io/manga-prompt-kit/samples/fr/">Téléchargement des PDF d’exemple</a></p>
+            <div style="margin-top: 20px; font-size: 0.9em; line-height: 1.6; border-top: 1px solid #ddd; padding-top: 15px;">
+                <p><strong>« Le Club des Essais » Épisodes 1 et 2</strong><br>
+                © 2026 Komairo Hiyori</p>
+                <p>Les parties de cette œuvre pour lesquelles l’éditeur détient le droit d’auteur et les autres droits autorisés sont fournies sous <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">licence Creative Commons Attribution 4.0 International (CC BY 4.0)</a>.</p>
+                <p>Lors de la réutilisation, veuillez indiquer le titre de l’œuvre, le nom de l’auteur « Komairo Hiyori », la source de l’œuvre originale et un lien vers la licence, et préciser clairement si des modifications ont été apportées.</p>
+                <p><small>L’intelligence artificielle générative a été utilisée pour la production des textes et des images ainsi que pour la traduction de cette œuvre. Les éléments dont les droits appartiennent à des tiers, comme les polices de caractères, sont soumis à leurs licences respectives. Rien dans cette licence ne restreint l’utilisation d’éléments non protégés par le droit d’auteur ou des lois similaires.</small></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="video-guides">
+        <h2>Guides vidéo</h2>
+        <p>Ces vidéos sont en anglais et s’ouvrent sur YouTube.</p>
+        <ul>
+            <li><a href="https://www.youtube.com/playlist?list=PLa-QGEwHSDRo">Liste de tutoriels (5 vidéos)</a></li>
+        </ul>
+    </section>
+
+    <footer style="text-align: center; margin-top: 50px; padding: 20px; border-top: 1px solid #ccc;">
+        <p>&copy; 2026 Takuma Yamada. Conçu avec Jetpack Compose.</p>
+    </footer>
+</body>
+</html>
