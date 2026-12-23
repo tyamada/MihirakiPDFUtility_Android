@@ -1,0 +1,39 @@
+【Nome da aplicação】
+Mihiraki: PDF Utility
+
+【Descrição curta】 (Máx. 80 caracteres)
+Una, divida, rode e organize PDFs para trabalho, estudos e documentos.
+
+【Descrição completa】 (Máx. 4000 caracteres)
+O Mihiraki PDF Utility é uma ferramenta poderosa concebida para o ajudar a organizar, unir, dividir e editar ficheiros PDF com facilidade no seu dispositivo Android. É ideal para trabalho, estudos académicos, envio de documentos, bem como para páginas duplas (Mihiraki), manga e livros digitalizados.
+
+【Principais funcionalidades】
+■ Vista de página dupla (Mihiraki)
+Veja duas páginas lado a lado. Suporte completo para leitura da direita para a esquerda (RTL) em livros japoneses e manga.
+
+■ Divisão avançada
+Divida páginas duplas em páginas individuais. Suporta divisão vertical (esquerda/direita) e horizontal (cima/baixo).
+
+■ Reordenação intuitiva
+Organize o seu PDF arrastando as miniaturas. Una vários ficheiros, insira páginas em branco e rode ou elimine páginas com facilidade.
+
+■ Recorte de margens
+Remova margens desnecessárias de documentos digitalizados indicando uma percentagem para cada lado.
+
+■ Segurança e metadados
+Suporte para PDFs protegidos por palavra-passe. Edite propriedades do documento como título, autor, assunto e palavras-chave.
+
+■ Diagnóstico e registos de auditoria
+Execute testes rápidos de diagnóstico na aplicação e consulte registos locais de auditoria (retenção de 24 horas, proteção de privacidade sem transmissão externa automática e com opção de partilha).
+
+■ Pronto para ambiente de trabalho (ChromeOS)
+Otimizado para ecrãs grandes e Chromebooks com atalhos de teclado e menus de contexto do rato.
+
+■ Pré-visualização em ecrã inteiro
+Inspecione páginas em alta resolução com zoom suave por pinça e navegação por deslize.
+
+■ Suporte multilingue
+Suporta 14 idiomas, incluindo português, inglês, japonês, coreano, chinês, alemão, francês, espanhol, italiano e muito mais.
+
+■ Foco na privacidade
+Todo o processamento de PDF decorre localmente no seu dispositivo. Os seus ficheiros nunca são carregados para servidores externos.

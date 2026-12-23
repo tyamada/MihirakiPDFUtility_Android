@@ -108,7 +108,7 @@ LABELS = {
     "hy": "Նմուշ PDF-ների ներբեռնում", "mn": "Жишээ PDF татах",
     "uz": "Namuna PDF fayllarini yuklab olish", "ky": "Үлгү PDF файлдарын жүктөп алуу",
     "eu": "Adibide-PDFen deskargak", "gl": "Descargas de PDF de mostra",
-    "be": "Спампоўка ўзораў PDF",
+    "be": "Спампоўка ўзораў PDF", "rm": "Telechargiar PDFs d’exempel",
 }
 
 
@@ -119,7 +119,7 @@ def page_locale(path):
     code = stem.split("_", 1)[1] if "_" in stem else "en"
     aliases = {"zh": "zh-Hans", "zh_cn": "zh-Hans", "zh-CN": "zh-Hans", "zh_hans": "zh-Hans",
                "zh_tw": "zh-Hant", "zh-TW": "zh-Hant", "zh_hant": "zh-Hant", "zh_hk": "zh-Hant",
-               "zh-HK": "zh-Hant", "tl": "fil", "in": "id"}
+               "zh-HK": "zh-Hant", "tl": "fil", "in": "id", "pt_pt": "pt", "fr_ca": "fr"}
     anchor = {"zh_tw": "zh_tw", "zh-TW": "zh_tw", "zh_hk": "zh_hk", "zh-HK": "zh_hk"}.get(code, "")
     language = aliases.get(code, code)
     if language not in LABELS: raise ValueError(f"{path}: unsupported public page locale {code}")
@@ -128,7 +128,7 @@ def page_locale(path):
 
 def hub_url(path):
     language, anchor = page_locale(path)
-    return HUB + ("en" if language in ("ms", "th", "pl", "hi", "nl", "sv", "cs", "hu", "ro", "el", "da", "nb", "fi", "sk", "hr", "bg", "uk", "sl", "lt", "lv", "et", "is", "tr", "bn", "ta", "ar", "he", "fa", "ur", "sw", "ka", "kk", "az", "sr", "mk", "sq", "mr", "te", "gu", "kn", "ml", "pa", "ca", "af", "zu", "am", "my", "km", "lo", "si", "hy", "mn", "uz", "ky", "eu", "gl", "be") else language) + "/" + ("#" + anchor if anchor else "")
+    return HUB + ("en" if language in ("ms", "th", "pl", "hi", "nl", "sv", "cs", "hu", "ro", "el", "da", "nb", "fi", "sk", "hr", "bg", "uk", "sl", "lt", "lv", "et", "is", "tr", "bn", "ta", "ar", "he", "fa", "ur", "sw", "ka", "kk", "az", "sr", "mk", "sq", "mr", "te", "gu", "kn", "ml", "pa", "ca", "af", "zu", "am", "my", "km", "lo", "si", "hy", "mn", "uz", "ky", "eu", "gl", "be", "rm") else language) + "/" + ("#" + anchor if anchor else "")
 
 
 def guide(path):
